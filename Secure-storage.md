@@ -1,3 +1,5 @@
+# How does the Equinox Secure Storage prompt behave on different platforms?
+
 ## Windows
 
 [[/issue_screenshots/windows.png]]
