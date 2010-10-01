@@ -1,1 +1,1 @@
-[[/issue_screenshots/keychain.png]]
+[[issue_screenshots/keychain.png]]
