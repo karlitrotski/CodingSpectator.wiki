@@ -14,3 +14,6 @@
 
 
 ## Linux
+
+[[/issue_screenshots/LinuxMasterPasswordDialog.png]]
+
