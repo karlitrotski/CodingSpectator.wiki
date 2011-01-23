@@ -54,7 +54,7 @@ After each release, the `site.xml` file in the `update_site` plugin gets updated
 
 ### Hosting the Eclipse Update Site at GitHub Repositories
 
-We have experiences problems with the CodingSpectator update site hosted on GitHub repositories (See issue #131).
+We have experienced problems with the CodingSpectator update site hosted on GitHub repositories (See issue #131).
 
 ## Running the JDT Refactoring JUnit tests (Optional)
 
