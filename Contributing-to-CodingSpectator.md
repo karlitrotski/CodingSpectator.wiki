@@ -74,6 +74,12 @@ The following two other plug-ins are also required. You need to check them out f
 1. org.eclipse.test.performance (v20101027)
 1. org.eclipse.text.tests (v20100520-0800)
 
+## Problems
+
+After checking out all the projects specified above and installing the required plug-ins the only errors that you should see in the "Problems" view of your workspace is the following.
+
+    Build path specifies execution environment J2SE-1.4. There are no JREs installed in the workspace that are strictly compatible with this environment.
+
 ## Additional Plug-ins (Optional)
 
 If you are not comfortable using Git from the command line you might want to install [EGit](http://download.eclipse.org/egit/updates-nightly). However, personally we have found that EGit creates more trouble than what it's worth.
