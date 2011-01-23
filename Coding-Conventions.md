@@ -1,97 +1,85 @@
-# Get the source code from {{git@github.com:vazexqi/CodingSpectator.git}} and checkout to the branch you want to contribute to.
-# Set the default coding style of your Eclipse workspace to [JDT UI Code Style Conventions|http://github.com/vazexqi/RefactoringWatcher/blob/master/coding-conventions/JDT%20UI%20Code%20Style%20Conventions.xml].
-# The test plug-ins depend on [SWTBot|http://www.eclipse.org/swtbot/]. So, if you are importing the test plugin-ins, you have to install [SWTBot|http://www.eclipse.org/swtbot/] on your Eclipse.
-# Import the projects you got from the git repository into your Eclipse workspace.
-# Put the names of authors on every class.
-# Don't commit any third party code unless we know that it's license is compatible with ours.
-# Add the following license header at the top of every file.
-{code}
-/**
- * This file is licensed under the University of Illinois/NCSA Open Source License. See LICENSE.TXT for details.
- */
-{code}
-# Try to commit small chunks of code just because they are easier to understand.
-# If a commit resolves an issue, refer to the issue number and URL in the commit message. Also, close the corresponding issue and put the SHA of the commit into the issue as a comment.
-# The first line of the commit message should fit into 80 characters. This is because most git based tool show only the first 80 characters when previewing the commit.
+1. Get the source code from `git@github.com:vazexqi/CodingSpectator.git` and checkout to the branch you want to contribute to.
+1. Set the default coding style of your Eclipse workspace to [JDT UI Code Style Conventions](http://github.com/vazexqi/CodingSpectator/blob/master/coding-conventions/JDT%20UI%20Code%20Style%20Conventions.xml).
+1. The test plug-ins depend on [SWTBot](http://www.eclipse.org/swtbot/). So, if you are importing the test plugin-ins, you have to install [SWTBot](http://www.eclipse.org/swtbot/) on your Eclipse.
+1. Import the projects you got from the git repository into your Eclipse workspace.
+1. Put the names of authors on every class.
+1. Don't commit any third party code unless we know that it's license is compatible with ours.
+1. Add the following license header at the top of every file.
+        /**
+         * This file is licensed under the University of Illinois/NCSA Open Source License. See LICENSE.TXT for details.
+         */
+1. Try to commit small chunks of code just because they are easier to understand.
+1. If a commit resolves an issue, refer to the issue number and URL in the commit message. Also, close the corresponding issue and put the SHA of the commit into the issue as a comment.
+1. The first line of the commit message should fit into 80 characters. This is because most git based tool show only the first 80 characters when previewing the commit.
 
-h3. Modifying Eclipse plugins
+## Modifying Eclipse plugins
 
-Ideally, we'd like to be able to tell all the changes that we've made to a file quickly. That is we don't want to have to diff various versions of the file in the repository. The following set of conventions ensure that we can easily see a list of files that we have changed and see the changes in each file by searching keywords such as {{CODINGSPECTATOR}}.
+Ideally, we'd like to be able to tell all the changes that we've made to a file quickly. That is we don't want to have to diff various versions of the file in the repository. The following set of conventions ensure that we can easily see a list of files that we have changed and see the changes in each file by searching keywords such as `CODINGSPECTATOR`.
 
-# If you add a Java file to a third-party code base, put it in a package whose name ends with {{.codingspectator}}, e.g. {{org.eclipse.jdt.internal.corext.refactoring.codingspectator}}.
-# If you want to modify a file from a third-party code base, first reformat the file and commit it. This makes it easier for us to see our changes to the original version of the code. You can use {{git stash}} to help you in this process. Basically, you stash your changes just before you commit, reformat the files that you've changed, make the reformatting a separate commit, then apply the stash and commit your changes. See [the entry on git stash|https://agora.cs.illinois.edu/display/transformation/Useful+Git+Commands#UsefulGitCommands-Whatshouldyoudoifyouareinthemiddleofsomethingandyouneedtoupdatei.e.gitpullbutdon%27twanttocommityourchangesyet%3F] for more information.
-# Add the following lines to the end of the default header javadoc.
-{code}
-/**
- *
- * .... Eclipse default javadoc
- *
- * @author <name> - <what was changed>
- */
-{code}
-# Also create a file called {{FilesChangedForCodingSpectator.txt}} (if it does not exist) at the top-level. Put the name of the file that you have modified. This makes it easier for us to track which files we have changed. The file {{FilesChangedForCodingSpectator.txt}} should have two sections and look like the following.
-{code}
-Changed Files
-=============
+1. If you add a Java file to a third-party code base, put it in a package whose name ends with `.codingspectator`, e.g. `org.eclipse.jdt.internal.corext.refactoring.codingspectator`.
+1. If you want to modify a file from a third-party code base, first reformat the file and commit it. This makes it easier for us to see our changes to the original version of the code. You can use `git stash` to help you in this process. Basically, you stash your changes just before you commit, reformat the files that you've changed, make the reformatting a separate commit, then apply the stash and commit your changes.
+1. Add the following lines to the end of the default header javadoc.
+        /**
+         *
+         * .... Eclipse default javadoc
+         *
+         * @author <name> - <what was changed>
+         */
+1. Also create a file called `FilesChangedForCodingSpectator.txt` (if it does not exist) at the top-level. Put the name of the file that you have modified. This makes it easier for us to track which files we have changed. The file `FilesChangedForCodingSpectator.txt` should have two sections and look like the following.
+        Changed Files
+        =============
 
-<List of files that we've changed, one file per line>
+        <List of files that we've changed, one file per line>
 
-Added Files
-===========
+        Added Files
+        ===========
 
-<List of new files that we've added, one file per line>
-{code}
-# Mark every method that you change by a comment that begins with the tag {{CODINGSPECTATOR}}, e.g.
-{code}
-//CODINSPECTATOR: Extracted getSimpleRefactoringDescriptor from createChange
-{code}
-If you add a task tag called {{CODINGSPECTATOR}} to the "Preferences/Java/Compiler/Task Tags" page, Eclipse will highlight and list these tags for you.
-# If you want to mark a section of the file as the changes you've made a file, separators the look like the following.
-{code}
-/////////////////
-//CODINGSPECTATOR
-/////////////////
-{code}
-{code}
-///////////////////////////////////////////////
-//CODINGSPECTATOR: Added the following methods.
-///////////////////////////////////////////////
-{code}
+        <List of new files that we've added, one file per line>
+1. Mark every method that you change by a comment that begins with the tag `CODINGSPECTATOR`, e.g.
+        //CODINSPECTATOR: Extracted getSimpleRefactoringDescriptor from createChange
+If you add a task tag called `CODINGSPECTATOR` to the "Preferences/Java/Compiler/Task Tags" page, Eclipse will highlight and list these tags for you.
+1. If you want to mark a section of the file as the changes you've made a file, separators the look like the following.
+        /////////////////
+        //CODINGSPECTATOR
+        /////////////////
+
+        ///////////////////////////////////////////////
+        //CODINGSPECTATOR: Added the following methods.
+        ///////////////////////////////////////////////
 Anything that comes after the above markers is the code that we've added to the original file.
 
-h3. Release
+## Release
 
-After each release, the {{site.xml}} file in the {{update_site}} plugin gets updated. We commit the change to this file and tag the commit by the version number, e.g. [v1.0.0.201011022017|http://github.com/vazexqi/CodingSpectator/tree/v1.0.0.201011022017]. When we push the update site into {{git@github.com:codingspectator/codingspectator.github.com.git}}, we tag that commit by the same version number. So, the two repositories {{git@github.com:vazexqi/CodingSpectator.git}} and {{git@github.com:codingspectator/codingspectator.github.com.git}} always have the same set of version tags.
+After each release, the `site.xml` file in the `update_site` plugin gets updated. We commit the change to this file and tag the commit by the version number, e.g. [v1.0.0.201011022017](http://github.com/vazexqi/CodingSpectator/tree/v1.0.0.201011022017). When we push the update site into `git@github.com:codingspectator/codingspectator.github.com.git`, we tag that commit by the same version number. So, the two repositories `git@github.com:vazexqi/CodingSpectator.git` and `git@github.com:codingspectator/codingspectator.github.com.git` always have the same set of version tags.
 
-h3. Running the JDT Refactoring JUnit tests (Optional)
+### Hosting the Eclipse Update Site at GitHub Repositories
 
-{tip}
+We have experiences problems with the CodingSpectator update site hosted on GitHub repositories (See issue #131).
+
+## Running the JDT Refactoring JUnit tests (Optional)
+
+### Version Numbers
 These are the known version numbers that work but isn't a strong dependency. A lower or higher number might work too. YMMV.
 
-*Mohsen*:
-{quote}
-What is the rationale behind these version numbers? E.g. are we checking out the latest versions of these plugins before the release of Eclipse Helios?
-{quote}
-{tip}
+**Mohsen**:
+>What is the rationale behind these version numbers? E.g. are we checking out the latest versions of these plugins before the release of Eclipse Helios?
 
 If you want to run the JDT Refactoring tests, you also need to check out the following:
 
-# org.eclipse.jdt.ui.tests (v20100520-0800)
-# org.eclipse.jdt.ui.tests.refactoring (v20100520-0800)
+1. org.eclipse.jdt.ui.tests (v20100520-0800)
+1. org.eclipse.jdt.ui.tests.refactoring (v20100520-0800)
 
-The following two other plug-ins are also required. You need to check them out from CVS directly since they aren't packaged as part of the Eclipse distribution). Check them out from :pserver:dev.eclipse.org:/cvsroot/eclipse. Use the username "anonymous" (no password). Click on "Versions" and select the following plug-ins and the required version number.
+The following two other plug-ins are also required. You need to check them out from CVS directly since they aren't packaged as part of the Eclipse distribution). Check them out from `:pserver:dev.eclipse.org:/cvsroot/eclipse`. Use the username "anonymous" (no password). Click on "Versions" and select the following plug-ins and the required version number.
 
-# org.eclipse.test.performance (v20101027)
-# org.eclipse.text.tests (v20100520-0800)
+1. org.eclipse.test.performance (v20101027)
+1. org.eclipse.text.tests (v20100520-0800)
 
+## Additional Plug-ins (Optional)
 
-h3. Additional Plug-ins (Optional)
+If you are not comfortable using Git from the command line you might want to install [EGit](http://download.eclipse.org/egit/updates-nightly). However, personally we have found that EGit creates more trouble than what it's worth.
 
-If you are not comfortable using Git from the command line you might want to install [EGit|http://download.eclipse.org/egit/updates-nightly]. However, personally we have found that EGit creates more trouble than what it's worth.
+### EGit Idiosyncrasies
 
-{warning:title=EGit Idiosyncrasies}
+**EGit** requires that you checkout the repository in a sub-directory of the current Eclipse workspace. It offers no option for checking the repository directly into the root of the current workspace.
 
-*Egit* requires that you checkout the repository in a sub-directory of the current Eclipse workspace. It offers no option for checking the repository directly into the root of the current workspace.
-
-*Egit* also checks out the files with its own default permissions that differ from the permission that you get from checking out the files manually through the command line. This is not necessarily a big problem but it creates confusion when you copy/paste files from another git repository.
-{warning}
+**EGit** also checks out the files with its own default permissions that differ from the permission that you get from checking out the files manually through the command line. This is not necessarily a big problem but it creates confusion when you copy/paste files from another git repository.
