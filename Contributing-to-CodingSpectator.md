@@ -64,6 +64,8 @@ These are the known version numbers that work but isn't a strong dependency. A l
 **Mohsen**:
 >What is the rationale behind these version numbers? E.g. are we checking out the latest versions of these plugins before the release of Eclipse Helios?
 
+>I think it makes more sense to pick a specific date, e.g. 5/20/2010, and check out the latest version of the required plugins up to that date. For example, if we have set the date 5/20/2010 in the following, we should have checked out an older version of org.eclipse.test.performance.
+
 If you want to run the JDT Refactoring tests, you also need to check out the following:
 
 1. org.eclipse.jdt.ui.tests (v20100520-0800)
