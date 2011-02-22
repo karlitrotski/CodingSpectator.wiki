@@ -91,3 +91,22 @@ If you are not comfortable using Git from the command line you might want to ins
 **EGit** requires that you checkout the repository in a sub-directory of the current Eclipse workspace. It offers no option for checking the repository directly into the root of the current workspace.
 
 **EGit** also checks out the files with its own default permissions that differ from the permission that you get from checking out the files manually through the command line. This is not necessarily a big problem but it creates confusion when you copy/paste files from another git repository.
+
+## Git conventions
+
+### Commit messages
+
+We will be following a modified version of the commit conventions suggested [here](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html). Basically the format of the commit message should look like this:
+
+```
+Short summary of commit (<80 characters)
+
+Leave a complete line between the short summary and this paragraph. The short summary should not have any leading or trailing whitespace. In this paragraph, you can write whatever else is needed to describe what was done and the rationale for the change. You should not wrap this paragraph and any other paragraphs that follow.
+
+If there is an associated issue, please say "This commit belongs to issue #xxx" as the last line of your commit message.
+```
+
+The conventions are enforced by the commit-msg script at the CodingSpectator/coding-conventions folder. To enable this, please execute the following from the command line from the root directory of your local version of CodingSpectator:
+
+1. `$cp coding-conventions/commit-msg .git/hooks/commit-msg`
+1. `$chmod +x .git/hooks/commit-msg`
