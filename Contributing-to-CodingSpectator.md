@@ -92,7 +92,7 @@ If you are not comfortable using Git from the command line you might want to ins
 
 **EGit** also checks out the files with its own default permissions that differ from the permission that you get from checking out the files manually through the command line. This is not necessarily a big problem but it creates confusion when you copy/paste files from another git repository.
 
-## Git conventions
+# Git conventions
 
 ### Commit messages
 
