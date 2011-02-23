@@ -103,7 +103,7 @@ Short summary of commit (<80 characters)
 
 Leave a complete line between the short summary and this paragraph. The short summary should not have any leading or trailing whitespace. In this paragraph, you can write whatever else is needed to describe what was done and the rationale for the change. You should not wrap this paragraph and any other paragraphs that follow.
 
-If there is an associated issue, please say "This commit belongs to issue #xxx" as the last line of your commit message.
+If there is an associated issue, please say something like "This commit belongs to issue #xxx" as the last line of your commit message. Having "issue #xxx" somewhere on that line is sufficient.
 ```
 
 The conventions are enforced by the commit-msg script at the CodingSpectator/coding-conventions folder. To enable this, please execute the following from the command line from the root directory of your local version of CodingSpectator:
