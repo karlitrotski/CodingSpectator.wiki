@@ -8,6 +8,7 @@
         /**
          * This file is licensed under the University of Illinois/NCSA Open Source License. See LICENSE.TXT for details.
          */
+**Hint:** If you import the code templates for CodingSpectator into your Eclipse, Eclipse will be able to automatically generate the license headers for new Java classes. Import the code templates for CodingSpectator from "coding-conventions/codetemplates.xml" into Eclipse by invoking "Window > Preferences > Java > Code Style > Code Templates > Import...". Having imported the code templates of CodingSpectator, Eclipse will automatically generate the license headers for new Java classes if you select the "Generate comments" check box on the "New Java Class" wizard.
 1. Try to commit small chunks of code just because they are easier to understand.
 1. If a commit resolves an issue, refer to the issue number and URL in the commit message. Also, close the corresponding issue and put the SHA of the commit into the issue as a comment.
 1. The first line of the commit message should fit into 80 characters. This is because most git based tool show only the first 80 characters when previewing the commit.
