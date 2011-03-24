@@ -51,11 +51,7 @@ Anything that comes after the above markers is the code that we've added to the 
 
 ## Release
 
-After each release, the `site.xml` file in the `update_site` plugin gets updated. We commit the change to this file and tag the commit by the version number, e.g. [v1.0.0.201011022017](http://github.com/vazexqi/CodingSpectator/tree/v1.0.0.201011022017). When we push the update site into `git@github.com:codingspectator/codingspectator.github.com.git`, we tag that commit by the same version number. So, the two repositories `git@github.com:vazexqi/CodingSpectator.git` and `git@github.com:codingspectator/codingspectator.github.com.git` always have the same set of version tags.
-
-### Hosting the Eclipse Update Site at GitHub Repositories
-
-We have experienced problems with the CodingSpectator update site hosted on GitHub repositories (See issue #131).
+After each release, the `site.xml` file in the `updatesite` plugin gets updated. We commit the change to this file and tag the commit by the version number, e.g. [v1.0.0.201011022017](http://github.com/vazexqi/CodingSpectator/tree/v1.0.0.201011022017).
 
 ## Running the JDT Refactoring JUnit tests (Optional)
 
@@ -77,7 +73,7 @@ The following two other plug-ins are also required. You need to check them out f
 1. org.eclipse.test.performance (v20101027)
 1. org.eclipse.text.tests (v20100520-0800)
 
-## Problems
+## Expected Problems
 
 After checking out all the projects specified above and installing the required plug-ins the only errors that you should see in the "Problems" view of your workspace is the following.
 
