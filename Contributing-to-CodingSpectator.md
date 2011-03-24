@@ -107,3 +107,33 @@ The conventions are enforced by the commit-msg script at the CodingSpectator/cod
 
 1. `$cp coding-conventions/commit-msg .git/hooks/commit-msg`
 1. `$chmod +x .git/hooks/commit-msg`
+
+### Commit file length
+
+On Windows, there is a limit (255) on the number of characters that a file can have. We exceeded that limit before in our tests and that cause problems for our developers who were using windows (see [#182]("https://github.com/vazexqi/CodingSpectator/issues/182")). So we have made a script to check this now. This script is pretty basic and requires bash and it basic command. It was modified from the sample script in .git/hook/pre-commit which also uses `tr` to check for non-ASCII characters.
+
+This is how to *install* the script:
+
+1. `$cp coding-conventions/commit-msg .git/hooks/pre-msg`
+1. `$chmod +x .git/hooks/pre-msg`
+
+This is a workflow showing what to do when something goes wrong:
+
+<pre>
+<pre>
+# Will fail the check
+$ git commit 
+Error: Attempting to commit a file that is longer than 200 characters.
+
+Loremipsumdolorsitamet,consecteturadipiscingelit.Sedaliquam,felisaccondimentumpretium,turpisnuncsemperturpis,egetconguearcuduisitametturpis.Mauristempusbibendumlacusutsollicitudin.Aliquameratvolutpat.Innuncmimetus
+has 213 characters.
+
+# Need to reset that file from the index
+$ git reset HEAD Loremipsumdolorsitamet,consecteturadipiscingelit.Sedaliquam,felisaccondimentumpretium,turpisnuncsemperturpis,egetconguearcuduisitametturpis.Mauristempusbibendumlacusutsollicitudin.Aliquameratvolutpat.Innuncmimetus
+
+# Rename the offensive file
+$ mv Loremipsumdolorsitamet,consecteturadipiscingelit.Sedaliquam,felisaccondimentumpretium,turpisnuncsemperturpis,egetconguearcuduisitametturpis.Mauristempusbibendumlacusutsollicitudin.Aliquameratvolutpat.Innuncmimetus shortName
+
+# Add it to the index again
+$ git add shortName
+</pre>
