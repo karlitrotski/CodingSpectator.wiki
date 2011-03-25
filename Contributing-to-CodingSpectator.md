@@ -103,7 +103,7 @@ Leave a complete line between the short summary and this paragraph. The short su
 If there is an associated issue, please say something like "This commit belongs to issue #xxx" as the last line of your commit message. Having "issue #xxx" somewhere on that line is sufficient.
 ```
 
-The conventions are enforced by the commit-msg script at the CodingSpectator/coding-conventions folder. To enable this, please execute the following from the command line from the root directory of your local version of CodingSpectator:
+The conventions are enforced by the [commit-msg](https://github.com/vazexqi/CodingSpectator/blob/master/coding-conventions/commit-msg) script at the CodingSpectator/coding-conventions folder. To enable this, please execute the following from the command line from the root directory of your local version of CodingSpectator:
 
 1. `$cp coding-conventions/commit-msg .git/hooks/commit-msg`
 1. `$chmod +x .git/hooks/commit-msg`
