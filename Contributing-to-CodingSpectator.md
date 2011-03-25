@@ -114,8 +114,8 @@ On Windows, there is a limit (255) on the number of characters that a file can h
 
 This is how to *install* the script:
 
-1. `$cp coding-conventions/commit-msg .git/hooks/pre-msg`
-1. `$chmod +x .git/hooks/pre-msg`
+1. `$cp coding-conventions/commit-msg .git/hooks/pre-commit`
+1. `$chmod +x .git/hooks/pre-commit`
 
 Right now the script checks that the file name does not exceed **200** characters. This is a workflow showing what to do when something goes wrong:
 
