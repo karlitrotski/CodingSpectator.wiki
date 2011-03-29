@@ -66,7 +66,7 @@ These are the known version numbers that work but isn't a strong dependency. A l
 If you want to run the JDT Refactoring tests, you also need to check out the following:
 
 1. org.eclipse.jdt.ui.tests (v20100520-0800)
-1. org.eclipse.jdt.ui.tests.refactoring (v20100520-0800)
+1. <strike>org.eclipse.jdt.ui.tests.refactoring (v20100520-0800)</strike> The git repository of CodingSpectator already contains a modified copy of this plug-in. So, you should no longer check out this plug-in from the Eclipse CVS repository.
 
 The following two other plug-ins are also required. You need to check them out from CVS directly since they aren't packaged as part of the Eclipse distribution). Check them out from `:pserver:dev.eclipse.org:/cvsroot/eclipse`. Use the username "anonymous" (no password). Click on "Versions" and select the following plug-ins and the required version number.
 
