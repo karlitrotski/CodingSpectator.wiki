@@ -54,7 +54,14 @@ Perform the following steps to release a new version of CodingSpectator.
 Update the change log at the root of the repository by the changes made in the new release. We usually have an issue devoted to releasing a new version of CodingSpectator in which we keep track of the issues that are addressed in the new release. Use the release issue to update the change log. Then, close the release issue.
 
 # Tag
-1. Commit the changes to the update site and change log. Use a commit message of the form `Released v<x>.<y>.<z>.<qualifier>` where `<x>`, `<y>`, `<z>` and `<qualifier>` are parts of the version of the generated feature. Push the commit to the remote repository. Be careful not to delete any `build.xml` files. For some reason, the build script of the update site sometimes deletes some of the other build scripts.
+1. Be careful not to delete any `build.xml` files. For some reason, the build script of the update site sometimes deletes some of the other build scripts.
+1. Commit the changes to the update site and change log. Use a commit message of the following form
+
+        Released v<x>.<y>.<z>.<qualifier>
+
+        This commit closes issue #<release-issue>.
+In the above message, `<x>`, `<y>`, `<z>` and `<qualifier>` are parts of the version of the generated feature. And, `<release-issue>` is the number of the issue devoted to the new release of CodingSpectator.
+1. Push the commit to the remote repository.
 1. Tag the commit containing the new release using the following command.
         
         git tag v<x>.<y>.<z>.<qualifier> <commit-sha>
