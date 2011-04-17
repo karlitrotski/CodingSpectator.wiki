@@ -18,6 +18,7 @@ Perform the following steps to release a new version of CodingSpectator.
 1. Copy The key store file (`CodingSpectatorKeyStore`) into `edu.illinois.codingspectator.updatesite/scripts/sign/`. This file is needed to sign the JAR files of the update site.
 1. Run the script `scripts/post-process-update-site.rb` from the `edu.illinois.codingspectator.updatesite` folder and enter the password of the key store when the script prompts you for the password.
 1. Open the `content.xml` file in `content.jar` and verify the `patchScope` elements. The following elements should exist in the XML file.
+
         <patchScope>
         <scope>
             <requires size="1">
@@ -25,7 +26,6 @@ Perform the following steps to release a new version of CodingSpectator.
             </requires>
         </scope>
         </patchScope>
-
         <patchScope>
         <scope>
             <requires size="1">
@@ -33,7 +33,6 @@ Perform the following steps to release a new version of CodingSpectator.
             </requires>
         </scope>
         </patchScope>
-
         <patchScope>
         <scope>
             <requires size="1">
