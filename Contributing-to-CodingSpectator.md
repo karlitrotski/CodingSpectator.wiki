@@ -40,6 +40,7 @@ Ideally, we'd like to be able to tell all the changes that we've made to a file 
         //CODINSPECTATOR: Extracted getSimpleRefactoringDescriptor from createChange
 If you add a task tag called `CODINGSPECTATOR` to the "Preferences/Java/Compiler/Task Tags" page, Eclipse will highlight and list these tags for you.
 1. If you want to mark a section of the file as the changes you've made a file, separators the look like the following.
+
         /////////////////
         //CODINGSPECTATOR
         /////////////////
