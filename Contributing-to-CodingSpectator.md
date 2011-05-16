@@ -29,6 +29,7 @@ Ideally, we'd like to be able to tell all the changes that we've made to a file 
          * @author <name> - <what was changed>
          */
 1. Also create a file called `FilesChangedForCodingSpectator.txt` (if it does not exist) at the top-level. Put the name of the file that you have modified. This makes it easier for us to track which files we have changed. The file `FilesChangedForCodingSpectator.txt` should have two sections and look like the following.
+
         Changed Files
         =============
 
