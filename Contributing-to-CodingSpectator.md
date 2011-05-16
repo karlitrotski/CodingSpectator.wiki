@@ -5,6 +5,7 @@
 1. Put the names of authors on every class.
 1. Don't commit any third party code unless we know that it's license is compatible with ours.
 1. Add the following license header at the top of every file.
+
         /**
          * This file is licensed under the University of Illinois/NCSA Open Source License. See LICENSE.TXT for details.
          */
