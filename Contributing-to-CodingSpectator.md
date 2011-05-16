@@ -3,7 +3,7 @@
 1. The test plug-ins depend on [SWTBot](http://www.eclipse.org/swtbot/). So, if you are importing the test plugin-ins, you have to install [SWTBot](http://www.eclipse.org/swtbot/) on your Eclipse.
 1. Import the projects you got from the git repository into your Eclipse workspace.
 1. Put the names of authors on every class.
-1. Don't commit any third party code unless we know that it's license is compatible with ours.
+1. Don't commit any third party code unless we know that its license is compatible with ours.
 1. Add the following license header at the top of every file.
 
         /**
