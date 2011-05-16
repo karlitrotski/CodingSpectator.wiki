@@ -21,6 +21,7 @@ Ideally, we'd like to be able to tell all the changes that we've made to a file 
 1. If you add a Java file to a third-party code base, put it in a package whose name ends with `.codingspectator`, e.g. `org.eclipse.jdt.internal.corext.refactoring.codingspectator`.
 1. If you want to modify a file from a third-party code base, first reformat the file and commit it. This makes it easier for us to see our changes to the original version of the code. You can use `git stash` to help you in this process. Basically, you stash your changes just before you commit, reformat the files that you've changed, make the reformatting a separate commit, then apply the stash and commit your changes.
 1. Add the following lines to the end of the default header javadoc.
+
         /**
          *
          * .... Eclipse default javadoc
