@@ -20,6 +20,8 @@ This commit belongs to issue #206.
 
 ### Patching the plug-ins
 
+1. First you would need to _disconnect_ the packages from the CVS directories. This prevents Eclipse from generating extra CVS metadata after we apply the patches. Right-click on the plug-in in Eclipse, select Team > Disconnect... 
+1. In the dialog that pops-up, do **not** delete the the CVS metadata. This allows us to reconnect to CVS, if necessary.
 1. Navigate to the root directory of CodingSpectator.
 1. Select the plug-in that you wish to generate a patch for.
 1. `git log directory-of-plugin` where directory-of-plugin is like org.eclipse.ltk.core.refactoring
