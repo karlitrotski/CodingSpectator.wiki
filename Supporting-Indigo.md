@@ -31,7 +31,7 @@ This commit belongs to issue #206.
 1. Right-click on the plug-in to patch and select Team > Apply Patch...
 1. Choose someFile.patch that was generated in the previous steps.
 1. In the next dialog, select "Apply the patch to the workspace root". **This step is very important – if you don't select the workspace root, the patch will not apply!**
-1. In the "Apply Patch" dialog, exclude all changes to bin. Select the changes to bin, right-click on them and select "Exclude". 
+1. In the "Apply Patch" dialog, exclude all changes to **bin**. Select the changes to **bin**, right-click on them and select "Exclude". 
 1. Review the changes and check that the patch can apply cleanly. Any changes that cannot be applied cleanly should be performed by hand.
 1. Commit the patched version
 ```
