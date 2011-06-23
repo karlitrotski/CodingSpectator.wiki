@@ -31,3 +31,9 @@ This commit belongs to issue #206.
 1. In the next dialog, select "Apply the patch to the workspace root"
 1. In the "Apply Patch" dialog, exclude all changes to bin. Select the changes to bin, right-click on them and select "Exclude". 
 1. Review the changes and check that the patch can apply cleanly. Any changes that cannot be applied cleanly should be performed by hand.
+1. Commit the patched version
+```
+Patched xxx.xxx.xxx 
+
+This commit belongs to issue #206.
+```
