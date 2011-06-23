@@ -1,0 +1,3 @@
+1. Download the Indigo version of Eclipse for RCP and RAP Developers from http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/indigor.
+1. Go to the "Plug-ins" view of Eclipse and select the plug-in you'd like to patch. Then, right click on the plug-in and checkout the source code of the plug-in from the CVS repository.
+1. Commit the checked out version of the plug-in into the git repository of CodingSpectator at "plug-ins/indigo". Please include the version of the plug-in that you're committing in the commit message.
