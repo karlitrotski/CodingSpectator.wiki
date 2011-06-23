@@ -13,7 +13,7 @@
 ```
 Initial commit of xxx.xxx.xxx 
 
-v2011xxxxxx-xxxx
+v.2011xxxxxx-xxxx
 
 This commit belongs to issue #206.
 ```
