@@ -13,11 +13,21 @@
 ```
 Initial commit of xxx.xxx.xxx 
 
-v.2011xxxxxx-xxxx
+v2011xxxxxx-xxxx
 
 This commit belongs to issue #206.
 ```
 
 ### Patching the plug-ins
 
-1. 
+1. Navigate to the root directory of CodingSpectator.
+1. Select the plug-in that you wish to generate a patch for.
+1. `git log directory-of-plugin` where directory-of-plugin is like org.eclipse.ltk.core.refactoring
+1. Scroll to the bottom of the log and note the SHA for the initial commit. Call this InitialSHA.
+1. `git diff --no-prefix InitialSHA master directory-of-plugin > someFile.patch`
+1. Navigate back to the Eclipse
+1. Right-click on the plug-in to patch and select Team > Apply Patch...
+1. Choose someFile.patch that was generated in the previous steps.
+1. In the next dialog, select "Apply the patch to the workspace root"
+1. In the "Apply Patch" dialog, exclude all changes to bin. Select the changes to bin, right-click on them and select "Exclude". 
+1. Review the changes and check that the patch can apply cleanly. Any changes that cannot be applied cleanly should be performed by hand.
