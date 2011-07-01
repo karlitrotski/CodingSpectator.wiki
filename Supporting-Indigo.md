@@ -18,6 +18,19 @@ v2011xxxxxx-xxxx
 This commit belongs to issue #206.
 ```
 
+### Check out the UDC plug-ins to patch
+
+The source code of UDC plug-ins reside in a different CVS repository. Thus, you cannot check the source of UDC plug-ins from the "Plug-ins" view. To check out the source code of UDC plug-ins used in Indigo take the following steps.
+
+1. Add the CVS repository `:pserver:anonymous@dev.eclipse.org:/cvsroot/technology` to the "CVS Repositories" view of Eclipse.
+1. Browse to the `HEAD/org.eclipse.epp` folder inside the CVS repository.
+1. Right-click on the `org.eclipse.epp` folder and select "Configure Branches and Versions...".
+1. Open the `MANIFEST.MF` file of one of the `org.eclipse.epp.usagedata.*` plug-ins. Some checked tags should appear in the area entitled "New tags found in the selected files:".
+1. Click on the "Add Checked Tags" button.
+1. Click on the "OK" button.
+1. Browse to `Versions/org.eclipse.epp/org.eclipse.epp INDIGO_R` inside the CVS repository.
+1. Find and check out the `org.eclipse.epp.usagedata.*` plug-ins tagged as `INDIGO_R`.
+
 ### Patch the plug-ins
 
 1. First you would need to _disconnect_ the packages from the CVS directories. This prevents Eclipse from generating extra CVS metadata after we apply the patches. Right-click on the plug-in in Eclipse, select Team > Disconnect... 
