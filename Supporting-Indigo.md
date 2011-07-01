@@ -2,7 +2,7 @@
 
 1. Download the Indigo version of Eclipse for RCP and RAP Developers from http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/indigor.
 
-### Check out plug-in to patch
+### Check out the plug-in to patch
 
 1. Switch to the indigo branch for CodingSpectator.
 1. Ensure that any plug-ins you check out will be in the plug-ins/indigo directory.
@@ -18,7 +18,7 @@ v2011xxxxxx-xxxx
 This commit belongs to issue #206.
 ```
 
-### Patching the plug-ins
+### Patch the plug-ins
 
 1. First you would need to _disconnect_ the packages from the CVS directories. This prevents Eclipse from generating extra CVS metadata after we apply the patches. Right-click on the plug-in in Eclipse, select Team > Disconnect... 
 1. In the dialog that pops-up, do **not** delete the the CVS metadata. This allows us to reconnect to CVS, if necessary.
