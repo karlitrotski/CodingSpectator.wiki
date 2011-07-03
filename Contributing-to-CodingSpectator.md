@@ -1,7 +1,7 @@
 1. Get the source code from `git@github.com:vazexqi/CodingSpectator.git` and checkout to the branch you want to contribute to.
 1. Set the default coding style of your Eclipse workspace to [JDT UI Code Style Conventions](http://github.com/vazexqi/CodingSpectator/blob/master/coding-conventions/JDT%20UI%20Code%20Style%20Conventions.xml).
 1. The test plug-ins depend on [SWTBot](http://www.eclipse.org/swtbot/). So, if you are importing the test plugin-ins, you have to install [SWTBot](http://www.eclipse.org/swtbot/) on your Eclipse.
-1. Import the projects you got from the git repository into your Eclipse workspace.
+1. Import the projects you got from the git repository into your Eclipse workspace. There are multiple copies of some of the plug-ins for supporting different releases (e.g. Helios and Indigo) of Eclipse. Your workspace should contain plug-ins specific to a single release of Eclipse.
 1. Put the names of authors on every class.
 1. Don't commit any third party code unless we know that its license is compatible with ours.
 1. Add the following license header at the top of every file.
@@ -74,19 +74,9 @@ The following two other plug-ins are also required. You need to check them out f
 
 ## Expected Problems
 
-After checking out all the projects specified above and installing the required plug-ins the only errors that you should see in the "Problems" view of your workspace is the following.
+After checking out all the projects specified above for the Helios release and installing the required plug-ins the only errors that you should see in the "Problems" view of your workspace is the following.
 
     Build path specifies execution environment J2SE-1.4. There are no JREs installed in the workspace that are strictly compatible with this environment.
-
-## Additional Plug-ins (Optional)
-
-If you are not comfortable using Git from the command line you might want to install [EGit](http://download.eclipse.org/egit/updates-nightly). However, personally we have found that EGit creates more trouble than what it's worth.
-
-### EGit Idiosyncrasies
-
-**EGit** requires that you checkout the repository in a sub-directory of the current Eclipse workspace. It offers no option for checking the repository directly into the root of the current workspace.
-
-**EGit** also checks out the files with its own default permissions that differ from the permission that you get from checking out the files manually through the command line. This is not necessarily a big problem but it creates confusion when you copy/paste files from another git repository.
 
 # Git conventions
 
