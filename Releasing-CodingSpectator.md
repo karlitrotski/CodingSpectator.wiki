@@ -17,7 +17,7 @@ Perform the following steps to release a new version of CodingSpectator.
 1. Press the button `Build`.
 1. Copy the key store file (`CodingSpectatorKeyStore`) into `edu.illinois.codingspectator.updatesite/scripts/sign/`. This file is needed to sign the JAR files of the update site.
 1. Run the script `scripts/post-process-update-site.rb` from the `edu.illinois.codingspectator.updatesite` folder and enter the password of the key store when the script prompts you for the password.
-1. Open the `content.xml` file in `content.jar` and verify the `patchScope` elements. The following elements should exist in the XML file.
+1. Open the `content.xml` file in `content.jar` and verify the `patchScope` elements. The following elements should exist in the XML file. Note that the specific values of the `range` attributes depend on the release of Eclipse that the update site is going to support.
 
         <patchScope>
         <scope>
@@ -56,14 +56,14 @@ Update the change log at the root of the repository by the changes made in the n
 1. Be careful not to delete any `build.xml` files. For some reason, the build script of the update site sometimes deletes some of the other build scripts.
 1. Commit the changes to the update site and change log. Use a commit message of the following form
 
-        Released v<x>.<y>.<z>.<qualifier>
+        Released v<x>.<y>.<z>.<qualifier> for <eclipse-release>
 
-        This commit closes issue #<release-issue>.
-In the above message, `<x>`, `<y>`, `<z>` and `<qualifier>` are parts of the version of the generated feature. And, `<release-issue>` is the number of the issue devoted to the new release of CodingSpectator.
+        This commit belongs to issue #<release-issue>.
+In the above message, `<x>`, `<y>`, `<z>` and `<qualifier>` are parts of the version of the generated feature, `<eclipse-release>` is the release of Eclipse that the generated update site is going to support, and, `<release-issue>` is the number of the issue devoted to this particular release of CodingSpectator.
 1. Push the commit to the remote repository.
 1. Tag the commit containing the new release using the following command.
         
-        git tag v<x>.<y>.<z>.<qualifier> <commit-sha>
+        git tag v<x>.<y>.<z>.<qualifier>-<eclipse-release> <commit-sha>
 Push the created tag to the remote repository using the following command.
 
         git push --tags
