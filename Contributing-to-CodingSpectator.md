@@ -53,10 +53,6 @@ If you add a task tag called `CODINGSPECTATOR` to the "Preferences/Java/Compiler
         ///////////////////////////////////////////////
 Anything that comes after the above markers is the code that we've added to the original file.
 
-## Release
-
-After each release, the `site.xml` file in the `updatesite` plugin gets updated. We commit the change to this file and tag the commit by the version number, e.g. [v1.0.0.201011022017](http://github.com/vazexqi/CodingSpectator/tree/v1.0.0.201011022017).
-
 ## Running the JDT Refactoring JUnit tests (Optional)
 
 ### Version Numbers
