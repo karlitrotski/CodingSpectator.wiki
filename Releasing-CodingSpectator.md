@@ -66,7 +66,7 @@ Update the change log at the root of the repository by the changes made in the n
 1. Be careful not to delete any `build.xml` files. For some reason, the build script of the update site sometimes deletes some of the other build scripts.
 1. Commit the changes to the update site and change log. Use a commit message of the following form
 
-        Released [unstable update] v<x>.<y>.<z>.<qualifier> for <eclipse-release>
+        Released v<x>.<y>.<z>.<qualifier> for <eclipse-release>
 
         This commit belongs to issue #<release-issue>.
 In the above message, `<x>`, `<y>`, `<z>` and `<qualifier>` are parts of the version of the generated feature, `<eclipse-release>` is the release of Eclipse that the generated update site is going to support, and, `<release-issue>` is the number of the issue devoted to this particular release of CodingSpectator.
