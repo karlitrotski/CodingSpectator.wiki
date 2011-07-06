@@ -13,6 +13,8 @@ Perform the following step to check out the UDC feature into your workspace.
 1. Add the CVS repository at `:pserver:anonymous@dev.eclipse.org:/cvsroot/technology` to the "CVS Repositories" view of your Eclipse.
 1. Go to `Versions/org.eclipse.epp`. If you do not find anything there, right client on `Versions/org.eclipse.epp` and select `Configure Branches and Versions...`. Next, select the file `features/org.eclipse.epp.usagedata.feature` in the `Browse files for tags:` pane. As a result of your selection, a list of branches and tags should appear in the `New tags found in the selected files:` pane. Make sure that all of the items in the `New tags found in the selected files:` pane are selected. Then, click on the `Add Checked Tags` and `OK` buttons. Finally, check out the right version of `org.eclipse.epp`. For example, if you would like to release for Eclipse Helios, check out `Versions/org.eclipse.epp/org.eclipse.epp HELIOS_R/features/org.eclipse.usagedata.feature/`. And, if you would like to release for Eclipse Indigo, check out `Versions/org.eclipse.epp/org.eclipse.epp INDIGO_R/features/org.eclipse.usagedata.feature/`.
 
+Since CodingSpectator has patched Helios (3.6.0) versions of Eclipse plug-ins and the UDC feature is going to fetch the UDC plug-ins installed on the running Eclipse, build the update site for Helios inside an instance of Eclipse Helios (3.6.0) for consistency.
+
 # Update site
 1. Remove the following folders and files from `edu.illinois.codingspectator.updatesite`.
     - `features/`
