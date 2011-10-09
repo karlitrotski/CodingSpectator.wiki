@@ -12,7 +12,7 @@
 **Hint:** If you import the code templates for CodingSpectator into your Eclipse, Eclipse will be able to automatically generate the license headers for new Java classes. Import the code templates for CodingSpectator from "coding-conventions/codetemplates.xml" into Eclipse by invoking "Window > Preferences > Java > Code Style > Code Templates > Import...". Having imported the code templates of CodingSpectator, Eclipse will automatically generate the license headers for new Java classes if you select the "Generate comments" check box on the "New Java Class" wizard.
 1. Try to commit small chunks of code just because they are easier to understand.
 1. If a commit resolves an issue, refer to the issue number in the commit message. Also, close the corresponding issue and put the SHA of the commit into the issue as a comment.
-1. The first line of the commit message should fit into 80 characters. This is because most git based tool show only the first 80 characters when previewing the commit.
+1. The first line of the commit message should fit into 72 characters. This is because most git based tool show only the first 72 characters when previewing the commit.
 
 ## Modifying Eclipse plugins
 
@@ -81,7 +81,7 @@ After checking out all the projects specified above for the Helios release and i
 We will be following a modified version of the commit conventions suggested [here](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html). Basically the format of the commit message should look like this:
 
 ```
-Short summary of commit (<80 characters)
+Short summary of commit (<=72 characters)
 
 Leave a complete line between the short summary and this paragraph. The short summary should not have any leading or trailing whitespace. In this paragraph, you can write whatever else is needed to describe what was done and the rationale for the change. You should not wrap this paragraph and any other paragraphs that follow.
 
