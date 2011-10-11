@@ -22,7 +22,7 @@ Since CodingSpectator has patched Helios (3.6.0) versions of Eclipse plug-ins an
     - `artifacts.jar`
     - `content.jar`
 1. Open `edu.illinois.codingspectator.updatesite/site.xml` in Eclipse.
-1. Remove any feature listed in `site.xml`.
+1. Remove all the features listed in `site.xml` and not any categories.
 1. Select the `CodingSpectator` category in the `Site Map`. Then, press the `Add Feature...` button and select `edu.illinois.codingspectator (1.0.0.qualifier)` from the popped up dialog.
 1. Press the button `Build`.
 1. Copy the key store file (`CodingSpectatorKeyStore`) into `edu.illinois.codingspectator.updatesite/scripts/sign/`. This file is needed to sign the JAR files of the update site.
