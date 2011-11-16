@@ -6,3 +6,5 @@
 
 [[Adding a new Java refactoring descriptor]]
 
+[[Analyzing CodingSpectator data]]
+
