@@ -20,6 +20,6 @@ Follow the steps below to interact with the database from commond line. I found 
 1. Get `sqltool.jar` and `hsqldb.jar` from `CodingSpectator/plug-ins/org.hsqldb/ant/downloads/hsqldb-2.2.5.zip`.
 1. `cd CodingSpectator/plug-ins/edu.illinois.codingspectator.csvtosql/ant/bin`
 1.  Get the Eclipse UDC data file from our private CodingSpectator SVN directory under Experiment/UDCData/commands.csv and copy it into this directory.
-1. `java -XX:MaxPermSize=512m -Xms40m -Xmx10G -jar sqltool.jar --rcFile ../../hsqldb/sqltool.rc db_file`
+1. `java -XX:MaxPermSize=512m -Xms40m -Xmx20G -jar sqltool.jar --rcFile ../../hsqldb/sqltool.rc db_file`
 1. A prompt would appear after successfully connecting (this could take several minutes depending on the size of the database).
 1. Enter `\i /path/to/CodingSpectator/scripts/sql-script.sql`
