@@ -1,8 +1,10 @@
-# Generate the CSV report
+# Analyzing CodingSpectator data
+
+## Generate the CSV report
 
 Use the `edu.illinois.codingspectator.logstocsv` program to generate the CSV file.
 
-# Import the CSV into a database
+## Import the CSV into a database
 
 Perform the following steps to import the CSV into the database:
 
@@ -11,7 +13,7 @@ Perform the following steps to import the CSV into the database:
 1. `cd bin`
 1. `CS_CSV="/path/to/logs.csv" java -XX:MaxPermSize=512m -Xms40m -Xmx20G -jar csvtosql.jar`
 
-# Running SQL scripts
+## Running SQL scripts
 
 Follow the steps below to interact with the database from commond line. I found the following instructions on the [web](http://www.stevencharlesrobinson.com/sites/scrobinson.nsf/docs/Running%20the%20HSQL%20interactive%20command%20line%20tool).
 
