@@ -1,4 +1,7 @@
 1. Get the source code from `git@github.com:vazexqi/CodingSpectator.git` and checkout to the branch you want to contribute to.
+1. Execute the following two commands to get the git submodules:
+  - `git submodule init`
+  - `git submodule update`
 1. Set the default coding style of your Eclipse workspace to [JDT UI Code Style Conventions](http://github.com/vazexqi/CodingSpectator/blob/master/coding-conventions/JDT%20UI%20Code%20Style%20Conventions.xml).
 1. The test plug-ins depend on [SWTBot](http://www.eclipse.org/swtbot/). So, if you are importing the test plugin-ins, you have to install [SWTBot](http://www.eclipse.org/swtbot/) on your Eclipse.
 1. Import the projects you got from the git repository into your Eclipse workspace. There are multiple copies of some of the plug-ins for supporting different releases (e.g. Helios and Indigo) of Eclipse. Your workspace should contain plug-ins specific to a single release of Eclipse.
