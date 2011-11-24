@@ -22,7 +22,7 @@ Since CodingSpectator has patched Helios (3.6.0) versions of Eclipse plug-ins an
     - `artifacts.jar`
     - `content.jar`
 1. Open `edu.illinois.codingspectator.updatesite/site.xml` in Eclipse.
-1. Remove all the features listed in `site.xml` and not any categories.
+1. Remove all the features listed in `site.xml` but not any categories.
 1. Select the `CodingSpectator` category in the `Site Map`. Then, press the `Add Feature...` button and select `edu.illinois.codingspectator (1.0.0.qualifier)` from the popped up dialog.
 1. Press the button `Build`.
 1. Copy the key store file (`CodingSpectatorKeyStore`) into `edu.illinois.codingspectator.updatesite/scripts/sign/`. This file is needed to sign the JAR files of the update site.
@@ -69,7 +69,7 @@ Update the change log at the root of the repository by the changes made in the n
         Released v<x>.<y>.<z>.<qualifier> for <eclipse-release>
 
         This commit belongs to issue #<release-issue>.
-In the above message, `<x>`, `<y>`, `<z>` and `<qualifier>` are parts of the version of the generated feature, `<eclipse-release>` is the release of Eclipse that the generated update site is going to support, and, `<release-issue>` is the number of the issue devoted to this particular release of CodingSpectator.
+In the above message, `<x>`, `<y>`, `<z>` and `<qualifier>` are parts of the version of the generated feature, `<eclipse-release>` is the release of Eclipse that the generated update site is going to support, and `<release-issue>` is the number of the issue devoted to this particular release of CodingSpectator.
 1. Push the commit to the remote repository.
 1. Tag the commit containing the new release using the following command.
         
