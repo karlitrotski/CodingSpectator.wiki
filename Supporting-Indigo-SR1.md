@@ -4,7 +4,7 @@
 
 ### Check out the plug-in to patch
 
-1. Switch to the indigo-sr1 branch for CodingSpectator.
+1. Switch to the indigo-sr1 branch for your local CodingSpectator git repository.
 1. Ensure that any plug-ins you check out will be in the "plug-ins/indigo-sr1" directory.
 1. Go to the "Plug-ins" view of Eclipse and select the plug-in you'd like to patch. Then, right click on the plug-in and select "Import As > Project from a Repository...".
 1. In the "Import Plug-ins and Fragments" dialog, select "Import the indicated version" (this is the default).
