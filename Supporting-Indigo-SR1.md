@@ -39,11 +39,12 @@ The source code of UDC plug-ins reside in a different CVS repository. Thus, you 
 1. Select the plug-in that you wish to generate a patch for.
 1. `git log directory-of-plugin` where directory-of-plugin is like "plug-ins/indigo/org.eclipse.ltk.core.refactoring".
 1. Scroll to the bottom of the log and note the SHA for the initial commit. Call this InitialSHA.
-1. `git diff --no-prefix InitialSHA master directory-of-plugin > someFile.patch`
+1. `git diff InitialSHA master directory-of-plugin > someFile.patch`
 1. Navigate back to your instance of Eclipse Indigo SR1.
 1. Right-click on the plug-in to patch and select "Team > Apply Patch...".
 1. Choose someFile.patch that was generated in the previous steps.
-1. In the next dialog, select "Apply the patch to the workspace root". **This step is very important – if you don't select the workspace root, the patch will not apply!**
+1. In the next dialog, select "Apply the patch to the workspace root".
+1. The patch contents will begin with "a/plug-ins/indigo". So, set the "Ignore leading path name segments:" to 3.
 1. In the "Apply Patch" dialog, exclude all changes to **bin**. Select the changes to **bin**, right-click on them and select "Exclude". 
 1. In the "Apply Patch" dialog, mark the "Generate a .rej file for unmerged hunks". Reject files will help you manually patch the files that Eclipse has failed to fully patch.
 1. Review the changes and check that the patch can apply cleanly. Any changes that cannot be applied cleanly should be performed by hand.
