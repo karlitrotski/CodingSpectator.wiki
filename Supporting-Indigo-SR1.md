@@ -19,6 +19,7 @@ v2011xxxxxx-xxxx
 
 This commit belongs to issue #338.
 ```
+
 ### Patch the plug-ins
 
 1. Navigate to the root directory of CodingSpectator.
