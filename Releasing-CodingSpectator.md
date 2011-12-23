@@ -6,7 +6,7 @@ Perform the following steps to release a new version of CodingSpectator.
 1. Run the tests in `edu.illinois.codingspectator.ui.tests` and ensure that all of them pass.
 
 # Obtaining the UDC feature
-You need the right version of `org.eclipse.epp.usagedata.feature` in your workspace for building the update site. See issue #214 for more details.
+You need the right version of `org.eclipse.epp.usagedata.feature` in your workspace for building the update site. See issue #214 for more details. If you are building an update site for Eclipse Indigo SR1, you should use the patched version of `org.eclipse.epp.usagedata.feature` in our Git repository not the original one in the CVS repository of UDC.
 
 Perform the following step to check out the UDC feature into your workspace.
 
