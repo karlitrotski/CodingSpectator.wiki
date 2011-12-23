@@ -26,7 +26,7 @@ Since CodingSpectator has patched Helios (3.6.0) versions of Eclipse plug-ins an
 1. Select the `CodingSpectator` category in the `Site Map`. Then, press the `Add Feature...` button and select `edu.illinois.codingspectator (1.0.0.qualifier)` from the popped up dialog.
 1. Press the button `Build`.
 1. Copy the key store file (`CodingSpectatorKeyStore`) into `edu.illinois.codingspectator.updatesite/scripts/sign/`. This file is needed to sign the JAR files of the update site.
-1. Run the script `scripts/post-process-update-site.rb` from the `edu.illinois.codingspectator.updatesite` folder and enter the password of the key store when the script prompts you for the password.
+1. Run the script `scripts/post-process-update-site.rb` from the `edu.illinois.codingspectator.updatesite` folder and enter the password of the key store when the script prompts you for the password. This script requires [Ruby](http://packages.ubuntu.com/oneiric/ruby1.9.1) and [xsltproc](http://packages.ubuntu.com/oneiric/xsltproc).
 1. Open the `content.xml` file in `content.jar` and verify the `patchScope` elements. The following elements should exist in the XML file. Note that the specific values of the `range` attributes depend on the release of Eclipse that the update site is going to support.
 
         <patchScope>
