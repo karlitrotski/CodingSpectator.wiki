@@ -20,6 +20,21 @@ v2011xxxxxx-xxxx
 This commit belongs to issue #338.
 ```
 
+### Check out the UDC plug-ins to patch
+
+The source code of UDC plug-ins reside in a different CVS repository. Thus, you cannot check the source of UDC plug-ins from the "Plug-ins" view. To check out the source code of UDC plug-ins used in Indigo take the following steps.
+
+1. Add the CVS repository `:pserver:anonymous@dev.eclipse.org:/cvsroot/technology` to the "CVS Repositories" view of Eclipse.
+1. Browse to the `HEAD/org.eclipse.epp` folder inside the CVS repository.
+1. Right-click on the `org.eclipse.epp` folder and select "Configure Branches and Versions...".
+1. Open the `MANIFEST.MF` file of one of the `org.eclipse.epp.usagedata.*` plug-ins. Some checked tags should appear in the area entitled "New tags found in the selected files:".
+1. Click on the "Add Checked Tags" button.
+1. Click on the "OK" button.
+1. Browse to `Versions/org.eclipse.epp/org.eclipse.epp INDIGO_R` inside the CVS repository.
+1. Find and check out the `org.eclipse.epp.usagedata.feautre` bundle tagged as `INDIGO_R`.
+1. Make the initial commit of `org.eclipse.epp.usagedata.feautre` into "plug-ins/indigo-sr1" folder.
+1. Replace `"license-feature-version="3.7.0.qualifier"` by `license-feature-version="3.7.1.qualifier"` in `plug-ins/indigo-sr1/org.eclipse.epp.usagedata.feature/feature.xml` and commit the change.
+
 ### Patch the plug-ins
 
 1. Navigate to the root directory of CodingSpectator.
