@@ -13,4 +13,6 @@ Sometimes, the exact type of the refactoring is not known at the time of instrum
 ```
 1. Add a new class called `NewReRefactoringContribution` that extends `JavaUIRefactoringContribution`.
 1. Add the following node to the extension point `org.eclipse.ltk.core.refactoring.refactoringContributions` in `org.eclipse.jdt.ui/plugin.xml`.
+```
         <contribution class="<the fully qualified name of NewReRefactoringContribution>" id="<the string representing the ID of the NewRe refactoring>"/>
+```
