@@ -1,4 +1,4 @@
-## Building CodingSpectator's Source Code
+## Compiling CodingSpectator in Eclipse
 
 1. Get the source code from `git@github.com:vazexqi/CodingSpectator.git` and checkout to the branch you want to contribute to.
 1. Execute the following two commands to get the git submodules:
