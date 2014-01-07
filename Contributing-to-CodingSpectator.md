@@ -1,10 +1,15 @@
+## Building CodingSpectator's Source Code
+
 1. Get the source code from `git@github.com:vazexqi/CodingSpectator.git` and checkout to the branch you want to contribute to.
 1. Execute the following two commands to get the git submodules:
   - `git submodule init`
   - `git submodule update`
-1. Set the default coding style of your Eclipse workspace to [JDT UI Code Style Conventions](http://github.com/vazexqi/CodingSpectator/blob/master/coding-conventions/JDT%20UI%20Code%20Style%20Conventions.xml).
 1. The test plug-ins depend on [SWTBot](http://www.eclipse.org/swtbot/). So, if you are importing the test plugin-ins, you have to install [SWTBot](http://www.eclipse.org/swtbot/) on your Eclipse.
 1. Import the projects you got from the git repository into your Eclipse workspace. There are multiple copies of some of the plug-ins for supporting different releases (e.g. Helios and Indigo) of Eclipse. Your workspace should contain plug-ins specific to a single release of Eclipse.
+
+## Coding Conventions
+
+1. Set the default coding style of your Eclipse workspace to [JDT UI Code Style Conventions](http://github.com/vazexqi/CodingSpectator/blob/master/coding-conventions/JDT%20UI%20Code%20Style%20Conventions.xml).
 1. Put the names of authors on every class.
 1. Don't commit any third party code unless we know that its license is compatible with ours.
 1. Add the following license header at the top of every file.
@@ -14,7 +19,7 @@
          */
 **Hint:** If you import the code templates for CodingSpectator into your Eclipse, Eclipse will be able to automatically generate the license headers for new Java classes. Import the code templates for CodingSpectator from "coding-conventions/codetemplates.xml" into Eclipse by invoking "Window > Preferences > Java > Code Style > Code Templates > Import...". Having imported the code templates of CodingSpectator, Eclipse will automatically generate the license headers for new Java classes if you select the "Generate comments" check box on the "New Java Class" wizard.
 1. Try to commit small chunks of code just because they are easier to understand.
-1. If a commit resolves an issue, refer to the issue number in the commit message. Also, close the corresponding issue and put the SHA of the commit into the issue as a comment.
+1. If a commit resolves an issue, refer to the issue in the commit message. GitHub automatically lists the SHA of the commit in the issue.
 1. The first line of the commit message should fit into 72 characters. This is because most git based tool show only the first 72 characters when previewing the commit.
 
 ## Modifying Eclipse Plugins
