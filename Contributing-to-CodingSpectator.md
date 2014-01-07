@@ -17,7 +17,7 @@
 1. If a commit resolves an issue, refer to the issue number in the commit message. Also, close the corresponding issue and put the SHA of the commit into the issue as a comment.
 1. The first line of the commit message should fit into 72 characters. This is because most git based tool show only the first 72 characters when previewing the commit.
 
-## Modifying Eclipse plugins
+## Modifying Eclipse Plugins
 
 Ideally, we'd like to be able to tell all the changes that we've made to a file quickly. That is we don't want to have to diff various versions of the file in the repository. The following set of conventions ensure that we can easily see a list of files that we have changed and see the changes in each file by searching keywords such as `CODINGSPECTATOR`.
 
@@ -77,7 +77,7 @@ After checking out all the projects specified above for the Helios release and i
 
     Build path specifies execution environment J2SE-1.4. There are no JREs installed in the workspace that are strictly compatible with this environment.
 
-# Git conventions
+# Git Conventions
 
 ### Commit messages
 
