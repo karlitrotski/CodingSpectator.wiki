@@ -57,6 +57,10 @@ Use the appropriate version of Eclipse to build the right version of the update 
 1. Copy the contents of the folder `edu.illinois.codingspectator.updatesite` except the `scripts` subfolder and hidden files into `public_html/updates` of the machine hosing the update site.
 1. Repeat the first two steps for the remote update site. 
 
+# Save
+
+Save a copy of the update sites at [https://github.com/reprogrammer/CodingSpectator-Releases].
+
 # Change Log
 Update the change log at the root of the repository by the changes made in the new release. We usually have an issue devoted to releasing a new version of CodingSpectator in which we keep track of the issues that are addressed in the new release. Use the release issue to update the change log. Then, close the release issue.
 
