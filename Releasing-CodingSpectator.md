@@ -1,5 +1,13 @@
 Perform the following steps to release a new version of CodingSpectator.
 
+# Eclipse Version
+
+Use the appropriate version of Eclipse to build the right version of the update site.
+
+- Helios: [Eclipse Helios (3.6.0)](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/helios/R/eclipse-rcp-helios-linux-gtk-x86_64.tar.gz)
+- Indigo: [Eclipse Indigo (3.7.0)](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/indigo/R/eclipse-rcp-indigo-linux-gtk-x86_64.tar.gz)
+- Indigo SR1: [Eclipse Indigo SR1 (3.7.1)](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/indigo/SR1/eclipse-rcp-indigo-SR1-linux-gtk-x86_64.tar.gz)
+
 # Test
 1. Run the tests in `org.eclipse.jdt.ui.tests.refactoring` and make sure that they all pass.
 1. Make sure the tests in `edu.illinois.codingspectator.monitor.tests` pass.
