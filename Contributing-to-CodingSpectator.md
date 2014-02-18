@@ -4,7 +4,7 @@
 1. Execute the following two commands to get the git submodules:
   - `git submodule init`
   - `git submodule update`
-1. The test plug-ins depend on [SWTBot](http://www.eclipse.org/swtbot/). So, if you are importing the test plugin-ins, you have to install [SWTBot](http://www.eclipse.org/swtbot/) on your Eclipse.
+1. The test plug-ins depend on [SWTBot](http://www.eclipse.org/swtbot/). So, if you are importing the test plug-ins, you have to install [SWTBot](http://www.eclipse.org/swtbot/) on your Eclipse. We have successfully built CodingSpectator with SWTBot 2.1.1.
 1. Import the projects in folders `submodules` and `plug-ins/common` of the git repository into your Eclipse workspace.
 1. Import the projects in folder `plug-ins` of the git repository that match the version of your running Eclipse. This folder contains multiple copies of some of the plug-ins for supporting different releases (e.g. Helios, Indigo, and Indigo SR1) of Eclipse (e.g. `plug-ins/helios`, `plug-ins/indigo`, and `plug-ins/indigo-sr1`). Your workspace should contain plug-ins specific to a single release of Eclipse, namely the ones for your running version of Eclipse. For instance, if you are running Eclipse Indigo SR1, import all the projects in folder `plug-ins/indigo-sr1`.
 
