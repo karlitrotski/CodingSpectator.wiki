@@ -1,5 +1,6 @@
 ## Compiling CodingSpectator in Eclipse
 
+1. Install Eclipse for RCP and RAP Developers. The version of Eclipse should match the version of Eclipse that you want to build CodingSpectator for. For instance, if you want to build CodingSpectator for Eclipse Helios, install [Eclipse Helios](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/heliosr). If you want to build CodingSpectator for Eclipse Indigo, install [Eclipse Indigo](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/indigor). Finally, if you want to install Eclipse for Eclipse Indigo SR1, install [Eclipse Indigo SR1](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/indigosr1).
 1. Get the source code from `git@github.com:vazexqi/CodingSpectator.git` and checkout to the branch you want to contribute to.
 1. Execute the following two commands to get the git submodules:
   - `git submodule init`
