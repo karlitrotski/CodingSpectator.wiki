@@ -2,4 +2,18 @@ The project is led by students of [University of Chile](http://www.uchile.cl). T
 
 # Maintenance procedure
 ## Initiation
-There are some [ideas](Change request ideas for the course Software engineering 2014, University of Chile) which is necessary to inspect and — if it is appropriate — prepare a change request issue.
+### Code understanding
+There are some [ideas](Change request ideas for the course Software engineering 2014, University of Chile) which are necessary to investigate and — if it is appropriate — prepare a change request issue. There is [the first milestone](../issues?milestone=1&state=open) where are all the ideas as separate issues. You can add another one. 
+
+#### How to investigate every issue
+- Choose your issues and mark you as an assignee,
+- do all you need to understand the subject, put comments to the issue, asks others, etc.,
+- when you are ready, comment your issue, what is necessary to do and briefly how to do it, and mark it with one or more labels:
+  - wontfix: if you find out it is already done and there is nothing todo,
+  - duplicate: if there is another idea which is related and everything is/will be explained there (make a link to the related issue),
+  - enhancement: if it is something to improve/implement, and also mark it with another label as:
+     - simple: if it is a simple task,
+     - feasible: if there is some work to do, but you think we can handle it,
+     - complex: if you think this task is too complex for us.
+
+With this overview we will prepare another set of issues within the second milestone. Those issues will serve as change requests.
