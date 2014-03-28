@@ -1,12 +1,20 @@
 The project is led by students of [University of Chile](http://www.uchile.cl). The goal is to extend  [CodingSpectator](https://github.com/vazexqi/CodingSpectator) project.
 
 # Maintenance procedure
+
+For the time and task management we use [issues](../issues) and [milestones](../issues/milestones). You can see various activities in [pulse](../pulse).
+
+Phases are:
+- initiation
+- implementation (concept location, impact analysis, prefactoring, actualization - testing, postfactoring)
+- conclusion 
+
 ## Initiation
 ### Code understanding — deadline 31 of march 2014
 There are some [ideas](Change request ideas for the course Software engineering 2014, University of Chile) which are necessary to investigate and — if it is appropriate — prepare a change request issue. There is [the first milestone](../issues?milestone=1&state=open) where are all the ideas as separate issues. You can add another one. 
 
 #### How to investigate every issue
-- **Choose** your issues and **mark** you as an **assignee**,
+- **Choose** your issues and **mark** you as an **assignee**. Some issues are labeled as [`important`](../issues?labels=important&milestone=1&state=open). It means we should investigate them first. You can also mark others as important or change the status if you do not agree. 
 - do all you need to **understand** the subject, put comments to the issue, asks others, etc. Remember that if we keep the discussion and documentation in english, we can ask former developers,
 - when you are ready, **comment** your issue, what is necessary to do and briefly how to do it, and **mark** it with one or more labels:
   - `wontfix`: if you find out it is already done and there is nothing todo,
