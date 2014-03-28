@@ -12,7 +12,7 @@ Sources of Information:
 - Use the version control system
 - Activities debugging ( breakpoints , step over , step into, etc. )
 - Use the keyboard ( discriminate active / inactive)
-- Boating activities in the code ( file change , revision of an entity reference , go to its definition , use the outline , etc. )
+- Browsing activities in the code ( file change , revision of an entity reference , go to its definition , use the outline , etc. )
 - Visible pieces of code at the same time:
 	* Opened tabs and tab selected
 	* Tabs visible and visible region code on the tab
