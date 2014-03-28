@@ -13,6 +13,8 @@ Phases are:
 ### Code understanding — deadline 31 of march 2014
 There are some [ideas](Change request ideas for the course Software engineering 2014, University of Chile) which are necessary to investigate and — if it is appropriate — prepare a change request issue. There is [the first milestone](../issues?milestone=1&state=open) where are all the ideas as separate issues. You can add another one. 
 
+Everyone should take about **two issues**. But it also depends on complexity. It is good to choose two similar issues.
+
 #### How to investigate every issue
 - **Choose** your issues and **mark** you as an **assignee**. Some issues are labeled as [`important`](../issues?labels=important&milestone=1&state=open). It means we should investigate them first. You can also mark others as important or change the status if you do not agree. 
 - do all you need to **understand** the subject, put comments to the issue, asks others, etc. Remember that if we keep the discussion and documentation in english, we can ask former developers,
