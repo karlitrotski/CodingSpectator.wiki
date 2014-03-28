@@ -14,7 +14,9 @@ There are some [ideas](Change request ideas for the course Software engineering 
   - `enhancement`: if it is something to improve/implement, and also mark it with another label as:
      - `simple`: if it is a simple task,
      - `feasible`: if there is some work to do, but you think we can handle it,
-     - `complex`: if you think this task is too complex for us.
-- if you are sure we will implement this idea, you can create new issue and assign this issue to [Implementation milestone](../issues?milestone=3&state=open). But anyway this is the goal of the [the second milestone](../issues?milestone=2&state=open). So do not spend time on it right now.
+     - `complex`: if you think this task is too complex for us,
+  - **close** the issue.
 
 This overview will serve as an input to another set of issues which we will prepare within [the second milestone](../issues?milestone=2&state=open). Those issues will serve as change requests.
+
+_Note: If you are sure we will implement this idea, you can create new issue and assign this issue to [Implementation milestone](../issues?milestone=3&state=open). But anyway this is the goal of the [the second milestone](../issues?milestone=2&state=open). So do not spend time on it right now._
