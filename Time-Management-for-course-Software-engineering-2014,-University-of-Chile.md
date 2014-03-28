@@ -2,7 +2,7 @@ The project is led by students of [University of Chile](http://www.uchile.cl). T
 
 # Maintenance procedure
 
-For the time and task management we use [issues](../issues) and [milestones](../issues/milestones). You can see various activities in [pulse](../pulse).
+For the time and task management we use [issues](../issues) and [milestones](../issues/milestones). You can see various activities on [pulse](../pulse), or [wiki history](_history).
 
 Phases are:
 - initiation
