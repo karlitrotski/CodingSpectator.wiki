@@ -16,4 +16,4 @@ There are some [ideas](Change request ideas for the course Software engineering 
      - feasible: if there is some work to do, but you think we can handle it,
      - complex: if you think this task is too complex for us.
 
-With this overview we will prepare another set of issues within the second milestone. Those issues will serve as change requests.
+This overview will serve as an input to another set of issues which we will prepare within [the second milestone](../issues?milestone=2&state=open). Those issues will serve as change requests.
