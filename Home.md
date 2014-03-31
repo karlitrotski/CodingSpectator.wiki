@@ -2,6 +2,8 @@
 
 [Information and management](Time Management for course Software engineering 2014, University of Chile)
 
+[[Related projects]]
+
 # Pages of the forked project
 
 [[Contributing to CodingSpectator]]
