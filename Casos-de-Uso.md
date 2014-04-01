@@ -64,3 +64,24 @@ y  se harán con los datos observados que se logren extraer (que ya lo haga o qu
 lo desarrolle el equipo). La forma de consulta de los mismos también está por definir.
 
 ***
+***
+## Caso de Uso: Escribir datos
+### Actores:
+- Almacenamiento de Datos/Servidor
+
+### Descripción:
+Luego de la recopilación de datos, estos son escritos y enviados al servidor que almacena esta información.
+
+### Datos:
+Datos recopilados por CodingSpectator
+
+### Estímulos:
+Cada un determinado tiempo CodingSpectator envía los datos. También esta la posibilidad que el mismo usuarios fuerce el programa para enviar los datos
+
+### Respuesta:
+Ninguna
+
+### Comentarios:
+Actualmente la información es escrita y enviada a los servidores de los creadores de CodingSpectator. Durante el desarrollo del proyecto se buscara mantener esta información solo de manera local o enviarla a algún servidor de nuestra propiedad.
+
+***
