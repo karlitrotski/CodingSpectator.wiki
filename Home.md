@@ -4,6 +4,8 @@
 
 [[Related projects]]
 
+[[Casos de Uso]]
+
 # Pages of the forked project
 
 [[Contributing to CodingSpectator]]
