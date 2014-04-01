@@ -15,8 +15,8 @@
 ***
 ## Caso de Uso: Visualizar Información
 ### Actores:
-Observador de Datos
-Almacenamiento de Datos/Servidor
+- Observador de Datos
+- Almacenamiento de Datos/Servidor
 
 ### Descripción
 Un Observador de Datos desea ver los Datos que ha recolectado CodingSpectator,
