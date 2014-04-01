@@ -85,3 +85,27 @@ Ninguna
 Actualmente la información es escrita y enviada a los servidores de los creadores de CodingSpectator. Durante el desarrollo del proyecto se buscara mantener esta información solo de manera local o enviarla a algún servidor de nuestra propiedad.
 
 ***
+##Caso de Uso: Gatillar Eventos
+
+###Actores:
+Programador (Usuario)
+
+### Descripción:
+
+Un usuario le da estimulos al sistema para que vaya almacenando ciertos datos
+desde eclipse o desde otras fuentes. El primer evento siempre es abrir eclipse,
+el que causa que se inicie CodingSpectator.
+
+### Datos: 
+No ocupa.
+
+
+### Estímulos:
+
+Cualquier acción definida en las fuentas de información, ya sea de eclipse
+o externa.
+
+### Respuesta:
+
+El sistema recopila de eclipse o las otras fuentes la información necesaria
+(ver Recopilar Datos) y los almacena (ver Escribir Datos)
