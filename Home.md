@@ -1,10 +1,10 @@
 # Information for the students of the course Software engineering 2014, University of Chile
 
-[Management](Time Management for course Software engineering 2014, University of Chile): what to do, when to do.
-
 [[Contributing to CodingSpectator]]: how to build, how to solve known errors, how to contribute.
 
-[[Related projects]]: projects where we can search for solutions of our issues
+[Management](Time Management for course Software engineering 2014, University of Chile): what to do, when to do.
+
+[[Related projects]]: projects where we can search for solutions
 
 [[Casos de Uso]]
 
