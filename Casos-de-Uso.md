@@ -76,7 +76,7 @@ Luego de la recopilación de datos, estos son escritos y enviados al servidor qu
 Datos recopilados por CodingSpectator
 
 ### Estímulos:
-Cada un determinado tiempo CodingSpectator envía los datos. También esta la posibilidad que el mismo usuarios fuerce el programa para enviar los datos
+No existe un estimulo directo. Un estimulo indirecto es la ejecución de Eclipse lo que inicia CodingSpectator, así cada un determinado tiempo CodingSpectator envía los datos. También esta la posibilidad que el mismo usuarios fuerce el programa para enviar los datos.
 
 ### Respuesta:
 Ninguna
