@@ -12,26 +12,28 @@
 
 # - Casos de Uso
 
-A continuación está el formato (BORRAR ESTO) para agregar un caso de uso. Es cómo se hace en la página 55 de la clase 4.
 ***
-## Caso de Uso de ejemplo1
-
+## Caso de Uso: Visualizar Información
 ### Actores:
-Actores
+Observador de Datos
+Almacenamiento de Datos/Servidor
 
 ### Descripción
-Descripción
+Un Observador de Datos desea ver los Datos que ha recolectado CodingSpectator,
+(o parte de ellos) de una forma que pueda entender el Observador.
 
 ### Datos
-Datos
+Información almacenada por CodingSpectator
 
 ### Estímulos
-Estímulos
+Algún botón o comando accionado por el Observador.
 
 ### Respuesta
-Respuesta
+Actualización/Visualización de los Datos que el Observador desea ver.
 
 ### Comentarios
-Comentarios
+La visualización de datos dependerá del desarrollo del resto de la aplicación,
+en referencia a que sí solo se muestra texto o se logra desarrollar una
+interfaz gráfica. Depende del tiempo y estado de avance.
 
 ***
