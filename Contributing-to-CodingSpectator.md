@@ -10,9 +10,7 @@ See the [original page](https://github.com/vazexqi/CodingSpectator/wiki/Contribu
 
     Build path specifies execution environment J2SE-1.4. There are no JREs installed in the workspace that are strictly compatible with this environment.
 
-## Other errors
-
-### Problems with `JCommander`
+## Problems with `JCommander`
 
     JCommander cannot be resolved to a type
     Package 'com.beust.jcommander' does not exist in this plug-in
@@ -25,14 +23,16 @@ Solution:
  4. choose in menu `Project`, `Build Project`. It should be without errors,
  5. now you can build all projects from `Project`, `Build All`.
 
-### Syntax errors
+## Syntax errors
 
     Syntax error, 'for each' statements are only available if source level is 1.5 or greater	
 
 Solution:
  1. If you use Java SE 8, install and use Java SE 6
 
-### Unknown resolutions
+## Unknown resolutions
+
+For now those errors do not affect build process. I can successfully build it, run it, and test it. If anybody know how to solve them, please edit this page and inform us.
 
     An API baseline has not been set for the current workspace.
     The attribute description is undefined for the annotation type Parameter
