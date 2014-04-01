@@ -4,6 +4,8 @@ Up-to-date information is on the [original page](https://github.com/vazexqi/Codi
 
 # Possible errors
 
+[Juraj](https://github.com/JurajKubelka): If I ignore an _API baseline_ error, I have only the expected error about _execution environment_ (see below).
+
 ## Expected error
 
 See the [original page](https://github.com/vazexqi/CodingSpectator/wiki/Contributing-to-CodingSpectator#expected-problems). There is nothing to do.
