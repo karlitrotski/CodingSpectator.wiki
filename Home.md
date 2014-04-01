@@ -2,13 +2,13 @@
 
 [Information and management](Time Management for course Software engineering 2014, University of Chile)
 
-[[Related projects]]
+[[Contributing to CodingSpectator]]: how to build, how to solve known errors, how to contribute.
+
+[[Related projects]]: projects where we can search for solutions of our issues
 
 [[Casos de Uso]]
 
 # Pages of the forked project
-
-[[Contributing to CodingSpectator]]
 
 [[Supporting Indigo]]
 
