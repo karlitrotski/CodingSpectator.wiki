@@ -25,6 +25,10 @@ Solution:
  4. choose in menu `Project`, `Build Project`. It should be without errors,
  5. now you can build all projects from `Project`, `Build All`.
 
+Description	Resource	Path	Location	Type
+Syntax error, 'for each' statements are only available if source level is 1.5 or greater	LocalSVNManager.java	/edu.illinois.codingspectator.monitor.core/src/edu/illinois/codingspectator/monitor/core/submission	line 87	Java Problem
+
+
 ### Unknown resolutions
 
     An API baseline has not been set for the current workspace.
