@@ -30,10 +30,19 @@ Solution:
 Solution:
  1. If you use Java SE 8, install and use Java SE 6
 
-## Unknown resolutions
-
-For now those errors do not affect build process. I can successfully build it, run it, and test it. If anybody know how to solve them, please edit this page and inform us.
+## API Baseline
 
     An API baseline has not been set for the current workspace.
+
+Solution:
+ 1. Open preferences, find `Plug-in Development`, `API Baselines`,
+ 2. choose `warning` for `Missing API baseline`.
+
+**We should set-up one**, but I do not know nothing about it. We should learn about it. If someone knows, please explain us.
+
+## Unknown resolutions
+
+For now those errors do not affect build process. I can successfully build it, run it, and test it. If anybody know how to solve them, please edit this page and inform us. Usually they disappear after yet another `Clean all`, `Build All` iteration.
+
     The attribute description is undefined for the annotation type Parameter
     The attribute names is undefined for the annotation type Parameter
