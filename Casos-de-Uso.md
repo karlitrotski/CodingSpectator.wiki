@@ -128,24 +128,24 @@ Registro de las operaciones, tiempo en que se ejecuta, duración, comentario.
 
 ### Estímulos:
 
--Errores de compilación.
-    -Errores en tiempo de ejecución.
-    -Presencia y uso de QuickFix
-    -Ejecución de test y resultados.
-    -Use the version control system
-    -Operaciones de debugging ( breakpoints , step over , step into, etc.)
-    -Uso del teclado (diferenciar activo / inactivo)
-    -Actividades de navegación (Cambios en el archivo, revisión de referencias entre entidades , ir a las definiciones, etc. )
-    -Partes visibles del código al mismo tiempo:
-        Tabs abiertas o seleccionadas.
-        Tabs visibles y regiones de código visible.
-	Tamaño de la pantalla ( s ) / ventana ( s ) , ubicación de las tabs, y cambio del tamaño de la pantalla / ventana.
-    -Lista de plugins instalados
-    -Uso de plugins.
-    -Uso de atajos del teclado.	
-    -Uso de botones.
-    -Uso de completación de código / asistente de contenido.
-    -Cuando el IDE pierde o gana foco (usuario usa otra aplicación).
+* Errores de compilación.
+* Errores en tiempo de ejecución.
+* Presencia y uso de QuickFix
+* Ejecución de test y resultados.
+* Uso del sistema de control de versiones.
+* Operaciones de debugging ( breakpoints , step over , step into, etc.)
+* Uso del teclado (diferenciar activo / inactivo)
+* Actividades de navegación (Cambios en el archivo, revisión de referencias entre entidades , ir a las definiciones, etc. )
+* Partes visibles del código al mismo tiempo:
+* Tabs abiertas o seleccionadas.
+* Tabs visibles y regiones de código visible.
+* Tamaño de la pantalla ( s ) / ventana ( s ) , ubicación de las tabs, y cambio del tamaño de la pantalla / ventana.
+* Lista de plugins instalados
+* Uso de plugins.
+* Uso de atajos del teclado.	
+* Uso de botones.
+* Uso de completación de código / asistente de contenido.
+* Cuando el IDE pierde o gana foco (usuario usa otra aplicación).
 
 ### Respuesta:
 El sistema procesa y registra la información en el log.
