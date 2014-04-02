@@ -37,8 +37,8 @@ Solution:
     An API baseline has not been set for the current workspace.
 
 Solution:
- 1. Open preferences, find `Plug-in Development`, `API Baselines`,
- 2. choose `warning` for `Missing API baseline`.
+ 1. Open `preferences` in `Window` menu, find `Plug-in Development`, `API Baselines`,
+ 2. Choose `warning` for `Missing API baseline`.
 
 **We should set-up one**, but I do not know nothing about it. We should learn about it. If someone knows, please explain us.
 
