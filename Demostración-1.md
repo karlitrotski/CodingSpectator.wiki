@@ -1,9 +1,17 @@
-## Objetivo marco de la Demostración
+### Objetivo marco de la Demostración
 
-## Conjunto de subproyectos y solicitudes
+Mostrar cómo CodingSpectator guarda la información, cómo se manejan las fuentes de información, en especial, cómo agregar nuevas fuentes de información o métodos
 
-## Lista de issues: Planificados (milestone), Realizados e Inconclusos
+* Juraj: Simplificar plugin
+* Joffre:
+Mostrar qué hemos hecho.
+Mostrar qué pasos a seguir para agregar fuente de información adicional.
+Mostrar alguna funcionalidad particular, como añadir un método.
 
-## Demostración de Integración de los cambios y ejecutar el software.
+### Conjunto de subproyectos y solicitudes
 
-## Mostrar los siguientes objetivos para la próxima demostración.
+### Lista de issues: Planificados (milestone), Realizados e Inconclusos
+
+### Demostración de Integración de los cambios y ejecutar el software.
+
+### Mostrar los siguientes objetivos para la próxima demostración.
