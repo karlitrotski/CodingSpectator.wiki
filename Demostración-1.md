@@ -1,6 +1,6 @@
 ### Objetivo marco de la Demostración
 
-Mostrar cómo CodingSpectator guarda la información, cómo se manejan las fuentes de información, en especial, cómo agregar nuevas fuentes de información o métodos
+Mostrar cómo CodingSpectator guarda la información, cómo se manejan las fuentes de información, en especial, cómo agregar nuevas fuentes de información o métodos, y cómo el plugin guarda la información.
 
 * Juraj: Simplificar plugin
 * Joffre:
