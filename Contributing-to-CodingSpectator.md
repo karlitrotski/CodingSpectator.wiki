@@ -12,6 +12,22 @@ See the [original page](https://github.com/vazexqi/CodingSpectator/wiki/Contribu
 
     Build path specifies execution environment J2SE-1.4. There are no JREs installed in the workspace that are strictly compatible with this environment.
 
+## Problem with `git submodule update`
+
+    jura$ git submodule init
+    Submodule 'submodules/bundle-updater' (git@github.com:reprogrammer/BundleUpdater.git) registered for path 'submodules/bundle-updater'
+    jura$ git submodule update
+    Cloning into 'submodules/bundle-updater'...
+    Permission denied (publickey).
+    fatal: Could not read from remote repository.
+    
+    Please make sure you have the correct access rights
+    and the repository exists.
+    Clone of 'git@github.com:reprogrammer/BundleUpdater.git' into submodule path 'submodules/bundle-updater' failed
+
+Solution: GitHub does not know your SSH key, see your [settings page](https://github.com/settings/ssh). There should be at least one SSH key. But it does not mean it is the one used by command `git`. You can find more help on the [same page](https://github.com/settings/ssh).
+
+
 ## Problems with `JCommander`
 
     JCommander cannot be resolved to a type
