@@ -58,6 +58,14 @@ Solution:
 
 **We should set-up one**, but I do not know nothing about it. We should learn about it. If someone knows, please explain us.
 
+## Package does not exist in this plug-in
+
+    Package 'org.hsqldb.auth' does not exist in this plug-in	MANIFEST.MF
+
+Some plug-ins needs to download files from the Internet. If it fails, it is necessary to try it again. I have had problems to just clean and build a related project. You can find `build.xml` file in appropriate project. For example for the package 'org.hsqldb.auth' it is 'org.hsqldb' project. Here find and select `build.xml` file, from context menu select `Run As..` / `Ant Build...`. In the window you can select first `remove-files` and press `apply` and `run`. Then you go again to  `Run As..` / `Ant Build...` and select `install-jars [default]`, press `Apply`, `Run`.
+
+The missing files should appears in project directory. If they do not appear, it good to try `Refresh` project.
+
 ## Unknown resolutions
 
 For now those errors do not affect build process. I can successfully build it, run it, and test it. If anybody know how to solve them, please edit this page and inform us. Usually they disappear after yet another `Clean all`, `Build All` iteration.
