@@ -66,6 +66,10 @@ Some plug-ins needs to download files from the Internet. If it fails, it is nece
 
 The missing files should appears in project directory. If they do not appear, it good to try `Refresh` project.
 
+## Must override a superclass method error
+
+If you have that kind of errors, see [page](http://javarevisited.blogspot.com/2013/02/must-override-superclass-method-java-eclipse.html)
+
 ## Unknown resolutions
 
 For now those errors do not affect build process. I can successfully build it, run it, and test it. If anybody know how to solve them, please edit this page and inform us. Usually they disappear after yet another `Clean all`, `Build All` iteration.
