@@ -8,3 +8,7 @@ Where to find log-file? In a workspace of your eclipse with the plugin you can f
 
     .metadata/.plugins/edu.illinois.codingspectator.data/1.0.0.qualifier/codingtracker
 
+Where to find listeners? You can find listeners inside package:
+
+`\edu.illinois.codingtracker.recording\src\edu\illinois\codingtracker\listeners\*.java`
+
