@@ -1,6 +1,8 @@
 # Information for the students of the course Software engineering 2014, University of Chile
 
-[[Contributing to CodingSpectator]]: how to build, how to solve known errors, how to contribute.
+[[GitHub mini How To]]: basic information about Git, GitHub, Markdown, commits.
+
+[[Contributing to CodingSpectator]]: how to build, how to solve **known errors**, how to contribute.
 
 [Management](Time Management for course Software engineering 2014, University of Chile): what to do, when to do.
 
