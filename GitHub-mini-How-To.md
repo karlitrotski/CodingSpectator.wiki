@@ -22,12 +22,17 @@
 Structure:
 
     Short name.
-    Description where you mention related issues and collaborators.
+    
+    Description.
+    Related issues.
+    Collaborators.
 
 Example:
 
     Preparation for new listener registration system.
-    It is pre-factoring for issue karlitrotski/CodingSpectator/#5.
+    
+    Pre-factoring of package edu.illinois.codingspectator.listeners.
+    It relates to issue karlitrotski/CodingSpectator/#5.
     Pair programming with @JurajKubelka.
 
 Real example [commit](/karlitrotski/CodingSpectator/commit/9d97fb272a262be12588b7590cef9a265ddfca80), [issue](/karlitrotski/CodingSpectator/issues/5). When someone has a question about it, s/he knows where to ask.
