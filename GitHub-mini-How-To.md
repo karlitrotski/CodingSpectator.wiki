@@ -1,7 +1,7 @@
 # Recommended applications
  - [SourceTree](http://www.sourcetreeapp.com) for Windows/Mac
  - GitHub for [Windows](https://windows.github.com)/[Mac](https://windows.github.com)
- - `git` from terminal
+ - [`git` in terminal](http://git-scm.com)
  - [others](http://git-scm.com/downloads/guis)
 
 # Git — Existing books, help, and tutorials
@@ -20,7 +20,7 @@
    - [3.2 Git Branching - Basic Branching and Merging](http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging), [StackOverflow](http://stackoverflow.com/questions/1453129/git-create-branch-from-current-checked-out-master), [other](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches)
 
 # GitHub — Writing and linking information
- - GitHub uses several edit modes. Markdown is a default one. See [Markdown documentation](https://help.github.com/categories/88/articles)
+ - GitHub uses several edit modes. **Markdown** is a default one. See [Markdown documentation](https://help.github.com/categories/88/articles)
  - [**references**](https://help.github.com/articles/writing-on-github#references) — make references to issues like this karlitrotski/CodingSpectator#5
  - [**mentions**](https://help.github.com/articles/mentions-on-github-pages) — you can mention persons like this @JurajKubelka, @katlitrotski.
 
