@@ -13,6 +13,7 @@
      - [2.6 Git Basics - Tagging](http://git-scm.com/book/en/Git-Basics-Tagging)
      - [Chapter 3 - Git Branching](http://git-scm.com/book/en/Git-Branching)
  - https://help.github.com
+ - [git - the simple guide](http://rogerdudler.github.io/git-guide/) — Thanks Carlo for the link :-)
  - [Google](https://www.google.com/search?q=git+tutorial+espa%C3%B1ol), [tutorial 1](http://elweb.co/git-tutorial-1-en-espanol/), [tutorial 2](http://charliedontcode.com/programacion/2011/11/27/tutorial-de-git-en-espanol.html) ...
    - [About remote repositories](https://help.github.com/articles/about-remote-repositories)
    - [Fetching remote](https://help.github.com/articles/fetching-a-remote)
