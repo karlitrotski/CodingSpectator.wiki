@@ -4,6 +4,8 @@
 
 [[Contributing to CodingSpectator]]: how to build, how to solve **known errors**, how to contribute.
 
+[[General information about source code]]: any information about source code which can serve us
+
 [Management](Time Management for course Software engineering 2014, University of Chile): what to do, when to do.
 
 [[Related projects]]: projects where we can search for solutions
