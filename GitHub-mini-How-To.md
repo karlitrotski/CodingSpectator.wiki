@@ -44,7 +44,7 @@ Example:
     It relates to issue karlitrotski/CodingSpectator/#5.
     Pair programming with @JurajKubelka.
 
-Real example [commit](/karlitrotski/CodingSpectator/commit/9d97fb272a262be12588b7590cef9a265ddfca80), [issue](/karlitrotski/CodingSpectator/issues/5). When someone has a question about it, s/he knows where to ask.
+Real example [commit](/karlitrotski/CodingSpectator/commit/9d97fb272a262be12588b7590cef9a265ddfca80), [better example](/karlitrotski/CodingSpectator/commit/70bd678023fe0f6c640bf6085f191d6084e892dc), [issue](/karlitrotski/CodingSpectator/issues/5). When someone has a question about it, s/he knows where to ask.
 
 # Recommended workflow
 
