@@ -34,7 +34,9 @@ Structure:
     
     Description.
     Related issues.
-    Collaborators.
+    Collaborators (if any, you do not have to write yourself, because your name appears with every commit).
+
+_Short name_ and _description_ help to understand the objective of commit. _Related issues_ help to interconnect commits with issues on the web. So it is easier to navigate on the GitHub web. _Collaborators_ keeps track of people who are in charge of the commit. So, other people can ask not only the person who made the commit, but also to other collaborators. And for the purpose of evaluation for the course it is also useful :-)
 
 Example:
 
@@ -42,9 +44,9 @@ Example:
     
     Pre-factoring of package edu.illinois.codingspectator.listeners.
     It relates to issue karlitrotski/CodingSpectator/#5.
-    Pair programming with @JurajKubelka.
+    Pair programming with @cinai.
 
-Real example [commit](/karlitrotski/CodingSpectator/commit/9d97fb272a262be12588b7590cef9a265ddfca80), [better example](/karlitrotski/CodingSpectator/commit/70bd678023fe0f6c640bf6085f191d6084e892dc), [issue](/karlitrotski/CodingSpectator/issues/5). When someone has a question about it, s/he knows where to ask.
+Real examples: [commit](/karlitrotski/CodingSpectator/commit/9d97fb272a262be12588b7590cef9a265ddfca80), [commit with better example](/karlitrotski/CodingSpectator/commit/70bd678023fe0f6c640bf6085f191d6084e892dc), [issue](/karlitrotski/CodingSpectator/issues/5). When someone has a question about it, s/he knows where to ask.
 
 # Recommended workflow
 
