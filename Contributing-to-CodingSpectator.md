@@ -70,6 +70,8 @@ The missing files should appears in project directory. If they do not appear, it
 
 If you have that kind of errors, see [page](http://javarevisited.blogspot.com/2013/02/must-override-superclass-method-java-eclipse.html)
 
+Or it is better to set in `Help` / `Preferences` / `Java/Compiler`, property `Compiler compliance level` to `1.6`. 
+
 ## Unknown resolutions
 
 For now those errors do not affect build process. I can successfully build it, run it, and test it. If anybody know how to solve them, please edit this page and inform us. Usually they disappear after yet another `Clean all`, `Build All` iteration.
