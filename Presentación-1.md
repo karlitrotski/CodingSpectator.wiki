@@ -32,25 +32,27 @@ XML por ejemplo (planes para la próxima presentación).
 
 - **Planificación**
 
+División de tareas.
+
 [Milestones](https://github.com/karlitrotski/CodingSpectator/issues/milestones)
 
 Issues para esta presentación:
 
-[Runtime errors](https://github.com/karlitrotski/CodingSpectator/issues/2)
+1. [Runtime errors](https://github.com/karlitrotski/CodingSpectator/issues/2)
 
-[Examine Test Case errors](https://github.com/karlitrotski/CodingSpectator/issues/3)
+2. [Examine Test Case errors](https://github.com/karlitrotski/CodingSpectator/issues/3)
 
-[Presence and use of QuickFix](https://github.com/karlitrotski/CodingSpectator/issues/4)
+3. [Presence and use of QuickFix](https://github.com/karlitrotski/CodingSpectator/issues/4)
 
-[Show a List of installed plugins](https://github.com/karlitrotski/CodingSpectator/issues/12)
+4. [Show a List of installed plugins](https://github.com/karlitrotski/CodingSpectator/issues/12)
 
-[File Format](https://github.com/karlitrotski/CodingSpectator/issues/19)
+5. [File Format](https://github.com/karlitrotski/CodingSpectator/issues/19)
 
-[Wiki](https://github.com/karlitrotski/CodingSpectator/issues/25)
+6. [Wiki](https://github.com/karlitrotski/CodingSpectator/issues/25)
 
-[Write or export tracked data into XML file](https://github.com/karlitrotski/CodingSpectator/issues/29)
+7. [Write or export tracked data into XML file](https://github.com/karlitrotski/CodingSpectator/issues/29)
 
-[Presentación](https://github.com/karlitrotski/CodingSpectator/issues/30)
+8. [Presentación](https://github.com/karlitrotski/CodingSpectator/issues/30)
 
 ***
 
