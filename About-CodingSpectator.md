@@ -1,6 +1,6 @@
 ### Sobre CodingSpectator
 
-CodingSpectator es un plugin de eclipse que capta ciertas acciones del usuario, cómo cambios en el código o usos de refactoring de eclipse, y lo guarda en un log.
+CodingSpectator es un plugin de eclipse que capta ciertas acciones del usuario, cómo cambios en el código o usos de refactoring de eclipse, y lo guarda en un log. El proyecto de desarrollará para Eclipse Indigo SR1.
 
 ![CodingSpectator Working](http://i1054.photobucket.com/albums/s499/matpardo/cs_zps5605531e.png)
 
