@@ -19,40 +19,85 @@ XML por ejemplo (planes para la próxima presentación).
 ***
 
 
-## Presentación:
+## Presentación 1:
 
 ***
 
+### Qué es CodingSpectator
 
-- **Qué es CodingSpectator**
+CodingSpectator es un plugin de eclipse que capta ciertas acciones del usuario, cómo cambios en el código o usos de refactoring de eclipse, y lo guarda en un log. El proyecto de desarrollará para Eclipse Indigo SR1.
 
+![CodingSpectator Working](http://i1054.photobucket.com/albums/s499/matpardo/cs_zps5605531e.png)
+
+_CodingSpectator en ejecución, es la pequeña "I" en la parte inferior de eclipse._
+
+Más informaciones en [[About-CodingSpectator]].
 
 ***
 
+### Planificación
 
-- **Planificación**
+ - Desde inicio teníamos ideas de desarrollo de Romain Robbes. 
+ - Las dividimos y hicimos [19 issues](/karlitrotski/CodingSpectator/issues?labels=idea).
+ - Cada persona o grupo tomó un issue para investigar. 
+   - algunos issues ya están cerrados porqué encontramos que la implementación está buena y no requiere un cambio,
+   - algunos issues requieren un desarrollo. 
+ - Tenemos tres [milestones](/karlitrotski/CodingSpectator/issues/milestones) relacionado a planes del curso
+ - Dificultades: 
+   - Entender código y compilar sin errores.
+   - No es posible definir complejidad de cada issue. 
+   - Entonces es imposible planificar cual issues terminamos para cada milestone.
+ - Estrategia:
+   - La gente toma issues que les gusta y
+   - comienza investigación,
+   - sigue desarrollo si es necesario,
+   - Nota: En otras palabras no tenemos idea que alcanzamos :-)
 
-División de tareas.
+### Desarrollo
 
-[Milestones](https://github.com/karlitrotski/CodingSpectator/issues/milestones)
+ - Para cada issue creamos un `branch`,
+ - cuando se termina el desarrollo, hacimos `merge` a `master`,
+ - `master` tiene que funcionar siempre,
+ - cuando terminamos trabajo, borramos el `branch`, porqué no sirve tener estos _punteros_ para siempre. Lo confunde a los programadores futuros. 
 
-Issues para esta presentación:
+#### Cada commit tiene esta forma
+
+__Structure:__
+
+    Short title.
+    
+    Description.
+    Related issues.
+    Collaborators (if any).
+
+Example:
+
+    Preparation for new listener registration system.
+    
+    Pre-factoring of package edu.illinois.codingspectator.listeners.
+    It relates to issue karlitrotski/CodingSpectator/#5.
+    Pair programming with @cinai.
+
+Más informaciones en [[GitHub mini How To]].
+
+### Lo que hemos hecho
+
+1. [Execution of tests and results](/karlitrotski/CodingSpectator/issues/5)
+
+2. [Detect when the development environment looses / gains focus](
+
+### En proceso
 
 1. [Runtime errors](https://github.com/karlitrotski/CodingSpectator/issues/2)
-
-2. [Examine Test Case errors](https://github.com/karlitrotski/CodingSpectator/issues/3)
 
 3. [Presence and use of QuickFix](https://github.com/karlitrotski/CodingSpectator/issues/4)
 
 4. [Show a List of installed plugins](https://github.com/karlitrotski/CodingSpectator/issues/12)
 
-5. [File Format](https://github.com/karlitrotski/CodingSpectator/issues/19)
+7. [Write tracked data into XML file](/karlitrotski/CodingSpectator/issues/29)
+   - [File Format](https://github.com/karlitrotski/CodingSpectator/issues/19)
 
-6. [Wiki](https://github.com/karlitrotski/CodingSpectator/issues/25)
-
-7. [Write or export tracked data into XML file](https://github.com/karlitrotski/CodingSpectator/issues/29)
-
-8. [Presentación](https://github.com/karlitrotski/CodingSpectator/issues/30)
+4. [/karlitrotski/CodingSpectator/issues/14](/karlitrotski/CodingSpectator/issues/14)
 
 ***
 
@@ -74,4 +119,3 @@ Sobre cambio a formato XML
 - **Demostración**
 
 ***
-
