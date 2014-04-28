@@ -86,7 +86,7 @@ Más informaciones en [[GitHub mini How To]].
 
 3. [Presence and use of QuickFix](https://github.com/karlitrotski/CodingSpectator/issues/4)
    - __Antes:__ sin apoyo
-   _ __Ahora:__ 
+   - __Ahora:__ 
      - escribimos cuando se cambia cantidad de _iconos_ (sugerencia cómo arreglar un error)
      - escribimos cuando se ocurre una ventana con Quick-fix posibilidades
    - __Planes:__
