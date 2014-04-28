@@ -114,6 +114,8 @@ Más informaciones en [[GitHub mini How To]].
      - queremos saber que tipo de _quick-fix_ usuario tomó
 
 4. [Show a List of installed plugins](https://github.com/karlitrotski/CodingSpectator/issues/12)
+   - __Antes:__ sin apoyo
+   _ __Ahora:__ está en última fase de implementación, ya sabemos dónde obtener esta información.
 
 7. [Write tracked data into XML file](/karlitrotski/CodingSpectator/issues/29)
    - [File Format](https://github.com/karlitrotski/CodingSpectator/issues/19)
