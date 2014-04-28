@@ -118,7 +118,25 @@ Más informaciones en [[GitHub mini How To]].
    _ __Ahora:__ está en última fase de implementación, ya sabemos dónde obtener esta información.
 
 7. [Write tracked data into XML file](/karlitrotski/CodingSpectator/issues/29)
-   - [File Format](https://github.com/karlitrotski/CodingSpectator/issues/19)
+   - __Antes:__ la versión anterior tiene su propio formato de esta forma:
+
+	l1397332439606#N/WithTestCases/bin/cl#1#1#
+	1397332440528#Crun#FactorialTest###0#
+	1397332480030#vFactorialTest#WithTestCases#
+	1397332480124#wFactorialTest#
+	1397332480436#AFactorialTest#cl.uchile.dcc.core.FactorialTest#testFactorial0#
+	1397332480436#BFactorialTest#Failure#
+	1397332480452#AFactorialTest#cl.uchile.dcc.core.FactorialTest#testFactorial2#
+	1397332480452#BFactorialTest#OK#
+	1397332480452#yFactorialTest#
+	1397332480452#c/WithTestCases/src/cl/uchile/dcc/core/FactorialTest.java#
+	1397332489593#
+
+   - __Desventajas:__ 
+     - Cada evento tiene su propia letra. Y el conjunto de letras disponibles ya está casi vacío.
+     - No es fácil tomar un archivo, importarlo en cualquier aplicación y hacer análisis. 
+   _ __Ahora:__ 
+     - hacemos refactoring de código para que podemos fácilmente agregar cualquier tipo de _writer_
 
 4. [Using of keyboard shortcuts](/karlitrotski/CodingSpectator/issues/14)
 
