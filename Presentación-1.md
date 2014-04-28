@@ -37,14 +37,15 @@ Más informaciones en [[About-CodingSpectator]].
 
 ### Planificación
 
- - Desde inicio teníamos ideas de desarrollo de Romain Robbes. 
- - Las dividimos y hicimos [19 issues](/karlitrotski/CodingSpectator/issues?labels=idea).
+ - Desde inicio teníamos __ideas__ de desarrollo de Romain Robbes. 
+ - Las dividimos y hicimos [__19 issues__](/karlitrotski/CodingSpectator/issues?labels=idea).
  - Cada persona o grupo tomó un issue para investigar. 
    - algunos issues ya están cerrados porqué encontramos que la implementación está buena y no requiere un cambio,
    - algunos issues requieren un desarrollo. 
- - Tenemos tres [milestones](/karlitrotski/CodingSpectator/issues/milestones) relacionado a planes del curso
- - Dificultades: 
-   - Entender código y compilar sin errores.
+ - Tenemos [__tres milestones__](/karlitrotski/CodingSpectator/issues/milestones) relacionado a planes del curso
+ - __Dificultades__: 
+   - Compilar sin errores (50 proyectos).
+   - Entender código por la complejidad.
    - No es posible definir complejidad de cada issue. 
    - Entonces es imposible planificar cual issues terminamos para cada milestone.
  - Estrategia:
@@ -83,8 +84,18 @@ Más informaciones en [[GitHub mini How To]].
 ### Lo que hemos hecho
 
 1. [Execution of tests and results](/karlitrotski/CodingSpectator/issues/5)
+ - __Antes:__ Teníamos sólo información cómo una prueba (test case) terminó: `OK` (verde). `FAILURE` (amarillo), `ERROR` (rojo), `IGNORED`, `UNDEFINED`.
+ - __Ahora__ tenemos:
+   - __estado:__  `OK` (verde). `FAILURE` (amarillo), `ERROR` (rojo), `IGNORED`, `UNDEFINED`,
+   - __progress state:__ `COMPLETED`, `NOT_STARTED`, `RUNNING`, `STOPPED`
+   - __stack trace__ en caso de un fallo
+ - Posible mejoras:
+   - Eclipse API debería ofrecer `actual result` y `expected result` por cada uno fallo. Ahora está siempre vació. Uno podría cambiar implementación en Eclipse para tener esta información. _Solución parcial:_ por ahora esto puede usuario leer en primera linea de `stack trace`.
+   - Podríamos escribir unas pruebas (test cases) para esta nueva funcionalidad pero por ahora se parece demasiado complejo. 
 
-2. [Detect when the development environment looses / gains focus](
+2. [Detect when the development environment looses / gains focus](/karlitrotski/CodingSpectator/issues/17)
+   - __Antes:__ sin apoyo
+   - __Ahora:__ cuando un usuario comienza a usar otra aplicación o cuando regresa a usar Eclipse, se escribe un el tiempo del cambio al log. 
 
 ### En proceso
 
@@ -97,7 +108,7 @@ Más informaciones en [[GitHub mini How To]].
 7. [Write tracked data into XML file](/karlitrotski/CodingSpectator/issues/29)
    - [File Format](https://github.com/karlitrotski/CodingSpectator/issues/19)
 
-4. [/karlitrotski/CodingSpectator/issues/14](/karlitrotski/CodingSpectator/issues/14)
+4. [Using of keyboard shortcuts](/karlitrotski/CodingSpectator/issues/14)
 
 ***
 
