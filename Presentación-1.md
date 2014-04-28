@@ -94,7 +94,7 @@ Más informaciones en [[GitHub mini How To]].
 
 4. [Show a List of installed plugins](https://github.com/karlitrotski/CodingSpectator/issues/12)
    - __Antes:__ sin apoyo
-   _ __Ahora:__ está en última fase de implementación, ya sabemos dónde obtener esta información.
+   - __Ahora:__ está en última fase de implementación, ya sabemos dónde obtener esta información.
 
 7. [Write tracked data into XML file](/karlitrotski/CodingSpectator/issues/29)
    - __Antes:__ la versión anterior tiene su propio formato de esta forma:
