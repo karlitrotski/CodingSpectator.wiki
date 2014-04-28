@@ -84,7 +84,7 @@ Más informaciones en [[GitHub mini How To]].
       - Eclipse no nos informa siempre cuando una aplicación termina. 
       - Aunque a veces aplicación termina con una excepción, Eclipse dice que la aplicación terminó bien (sin error).
 
-3. [Presence and use of QuickFix](https://github.com/karlitrotski/CodingSpectator/issues/4)
+2. [Presence and use of QuickFix](https://github.com/karlitrotski/CodingSpectator/issues/4)
    - __Antes:__ sin apoyo
    - __Ahora:__ 
      - escribimos cuando se cambia cantidad de _iconos_ (sugerencia cómo arreglar un error)
@@ -92,11 +92,11 @@ Más informaciones en [[GitHub mini How To]].
    - __Planes:__
      - queremos saber que tipo de _quick-fix_ usuario tomó
 
-4. [Show a List of installed plugins](https://github.com/karlitrotski/CodingSpectator/issues/12)
+3. [Show a List of installed plugins](https://github.com/karlitrotski/CodingSpectator/issues/12)
    - __Antes:__ sin apoyo
    - __Ahora:__ está en última fase de implementación, ya sabemos dónde obtener esta información.
 
-7. [Write tracked data into XML file](/karlitrotski/CodingSpectator/issues/29)
+4. [Write tracked data into XML file](/karlitrotski/CodingSpectator/issues/29)
    - __Antes:__ la versión anterior tiene su propio formato de esta forma:
 
      ```
@@ -119,7 +119,7 @@ Más informaciones en [[GitHub mini How To]].
      - No es fácil tomar un archivo, importarlo en cualquier aplicación y hacer análisis. 
    - __Ahora:__ hacemos refactoring de código para que podemos fácilmente agregar cualquier tipo de _writer_
 
-4. [Using of keyboard shortcuts](/karlitrotski/CodingSpectator/issues/14)
+5. [Using of keyboard shortcuts](/karlitrotski/CodingSpectator/issues/14)
    - __Antes:__ sin apoyo
    - __Ahora:__ en proceso de investigación
  
