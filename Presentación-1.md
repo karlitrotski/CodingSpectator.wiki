@@ -18,16 +18,18 @@ Más informaciones en [[About-CodingSpectator]].
    - algunos issues ya están cerrados porqué encontramos que la implementación está buena y no requiere un cambio,
    - algunos issues requieren un desarrollo. 
  - Tenemos [__tres milestones__](/karlitrotski/CodingSpectator/issues/milestones) relacionado a planes del curso
- - __Dificultades__: 
+ - __Dificultades:__ 
    - Compilar sin errores (50 proyectos).
    - Entender código por la complejidad.
    - No es posible definir complejidad de cada issue. 
    - Entonces es imposible planificar cual issues terminamos para cada milestone.
- - Estrategia:
+ - __Estrategia:__
    - La gente toma issues que les gusta y
    - comienza investigación,
    - sigue desarrollo si es necesario,
    - Nota: En otras palabras no tenemos idea que alcanzamos :-)
+
+***
 
 ### Desarrollo
 
@@ -56,6 +58,8 @@ Example:
 
 Más informaciones en [[GitHub mini How To]].
 
+***
+
 ### Lo que hemos hecho
 
 1. [Execution of tests and results](/karlitrotski/CodingSpectator/issues/5)
@@ -72,7 +76,7 @@ Más informaciones en [[GitHub mini How To]].
    - __Antes:__ sin apoyo
    - __Ahora:__ cuando un usuario comienza a usar otra aplicación o cuando regresa a usar Eclipse, se escribe un el tiempo del cambio al log. 
 
-### En proceso
+### En proceso (Planes)
 
 1. [Runtime errors](https://github.com/karlitrotski/CodingSpectator/issues/2)
    - __Antes:__ sin apoyo
@@ -114,24 +118,11 @@ Más informaciones en [[GitHub mini How To]].
      - hacemos refactoring de código para que podemos fácilmente agregar cualquier tipo de _writer_
 
 4. [Using of keyboard shortcuts](/karlitrotski/CodingSpectator/issues/14)
+   - __Antes:__ sin apoyo
+   - __Ahora:__ en proceso de investigación
+ 
+*** 
 
-***
+### Demostración
 
-- **Cambios**
-
-Aquí deben ir las issues que produjeron algún cambio.
-Mencionar algunos problemas.
-
-***
-
-- **Planes**
-
-[Presentación 2](https://github.com/karlitrotski/CodingSpectator/issues?milestone=4&state=open)
-
-Sobre cambio a formato XML
-
-***
-
-- **Demostración**
-
-***
+Ahora una demostración :-)
