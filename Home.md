@@ -12,6 +12,8 @@
 
 [[Casos de Uso]]
 
+[[About CodingSpectator]]: Wiki sobre el proyecto según el formato pedido en el curso.
+
 # Pages of the forked project
 
 [[Supporting Indigo]]
