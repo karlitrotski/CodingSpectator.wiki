@@ -63,14 +63,17 @@ Más informaciones en [[GitHub mini How To]].
 ### Lo que hemos hecho
 
 1. [Execution of tests and results](/karlitrotski/CodingSpectator/issues/5)
- - __Antes:__ Teníamos sólo información cómo una prueba (test case) terminó: `OK` (verde). `FAILURE` (amarillo), `ERROR` (rojo), `IGNORED`, `UNDEFINED`.
- - __Ahora__ tenemos:
-   - __estado:__  `OK` (verde). `FAILURE` (amarillo), `ERROR` (rojo), `IGNORED`, `UNDEFINED`,
-   - __progress state:__ `COMPLETED`, `NOT_STARTED`, `RUNNING`, `STOPPED`
-   - __stack trace__ en caso de un fallo
- - Posible mejoras:
-   - Eclipse API debería ofrecer `actual result` y `expected result` por cada uno fallo. Ahora está siempre vació. Uno podría cambiar implementación en Eclipse para tener esta información. _Solución parcial:_ por ahora esto puede usuario leer en primera linea de `stack trace`.
-   - Podríamos escribir unas pruebas (test cases) para esta nueva funcionalidad pero por ahora se parece demasiado complejo. 
+
+   ![junit](https://cloud.githubusercontent.com/assets/465505/2823674/baf5d7dc-cf22-11e3-86cd-582fe849836e.png)
+
+   - __Antes:__ Teníamos sólo información cómo una prueba (test case) terminó: `OK` (verde). `FAILURE` (amarillo), `ERROR` (rojo), `IGNORED`, `UNDEFINED`.
+   - __Ahora__ tenemos:
+     - __estado:__  `OK` (verde). `FAILURE` (amarillo), `ERROR` (rojo), `IGNORED`, `UNDEFINED`,
+     - __progress state:__ `COMPLETED`, `NOT_STARTED`, `RUNNING`, `STOPPED`
+     - __stack trace__ en caso de un fallo
+   - Posible mejoras:
+     - Eclipse API debería ofrecer `actual result` y `expected result` por cada uno fallo. Ahora está siempre vació. Uno podría cambiar implementación en Eclipse para tener esta información. _Solución parcial:_ por ahora esto puede usuario leer en primera linea de `stack trace`.
+     - Podríamos escribir unas pruebas (test cases) para esta nueva funcionalidad pero por ahora se parece demasiado complejo. 
 
 2. [Detect when the development environment looses / gains focus](/karlitrotski/CodingSpectator/issues/17)
    - __Antes:__ sin apoyo
@@ -85,6 +88,7 @@ Más informaciones en [[GitHub mini How To]].
       - Aunque a veces aplicación termina con una excepción, Eclipse dice que la aplicación terminó bien (sin error).
 
 2. [Presence and use of QuickFix](https://github.com/karlitrotski/CodingSpectator/issues/4)
+   ![quickfix](https://cloud.githubusercontent.com/assets/465505/2823673/baf5b856-cf22-11e3-8447-24d9431a3d67.png)
    - __Antes:__ sin apoyo
    - __Ahora:__ 
      - escribimos cuando se cambia cantidad de _iconos_ (sugerencia cómo arreglar un error)
