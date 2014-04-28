@@ -6,7 +6,7 @@ CodingSpectator es un plugin de eclipse que capta ciertas acciones del usuario, 
 
 _CodingSpectator en ejecución, es la pequeña "I" en la parte inferior de eclipse._
 
-Más informaciones en [[About-CodingSpectator]].
+Más informaciones en [[About CodingSpectator]].
 
 ***
 
