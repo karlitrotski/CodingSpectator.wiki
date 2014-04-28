@@ -100,12 +100,18 @@ Más informaciones en [[GitHub mini How To]].
 ### En proceso
 
 1. [Runtime errors](https://github.com/karlitrotski/CodingSpectator/issues/2)
- - __Antes:__ no existía información cómo terminó una aplicación del usuario.
- - __Ahora:__ escribimos resultados cuando una aplicación termina. Enfrentamos __dos problemas__:
-    - Eclipse no nos informa siempre cuando una aplicación termina. 
-    - Aunque a veces aplicación termina con una excepción, Eclipse dice que la aplicación terminó bien (sin error).
+   - __Antes:__ sin apoyo
+   - __Ahora:__ escribimos resultados cuando una aplicación termina. Enfrentamos __dos problemas__:
+      - Eclipse no nos informa siempre cuando una aplicación termina. 
+      - Aunque a veces aplicación termina con una excepción, Eclipse dice que la aplicación terminó bien (sin error).
 
 3. [Presence and use of QuickFix](https://github.com/karlitrotski/CodingSpectator/issues/4)
+   - __Antes:__ sin apoyo
+   _ __Ahora:__ 
+     - escribimos cuando se cambia cantidad de _iconos_ (sugerencia cómo arreglar un error)
+     - escribimos cuando se ocurre una ventana con Quick-fix posibilidades
+   - __Planes:__
+     - queremos saber que tipo de _quick-fix_ usuario tomó
 
 4. [Show a List of installed plugins](https://github.com/karlitrotski/CodingSpectator/issues/12)
 
