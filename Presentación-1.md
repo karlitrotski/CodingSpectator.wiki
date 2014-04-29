@@ -62,7 +62,7 @@ Más informaciones en [[GitHub mini How To]].
 
 ### Lo que hemos hecho
 
-1. [Execution of tests and results](/karlitrotski/CodingSpectator/issues/5)
+1) [Execution of tests and results](/karlitrotski/CodingSpectator/issues/5)
 
    ![junit](https://cloud.githubusercontent.com/assets/465505/2823674/baf5d7dc-cf22-11e3-86cd-582fe849836e.png)
 
@@ -75,11 +75,11 @@ Más informaciones en [[GitHub mini How To]].
      - Eclipse API debería ofrecer `actual result` y `expected result` por cada fallo. Ahora está siempre vacío. Se podría cambiar implementación en Eclipse para obtener esta información. _Solución parcial:_ por ahora esto puede ser leído por el usuario en la primera linea de `stack trace`.
      - Podríamos escribir unas pruebas (test cases) para esta nueva funcionalidad pero por ahora se parece demasiado complejo. 
 
-2. [Detect when the development environment looses / gains focus](/karlitrotski/CodingSpectator/issues/17)
+2) [Detect when the development environment looses / gains focus](/karlitrotski/CodingSpectator/issues/17)
    - __Antes:__ sin soporte.
    - __Ahora:__ cuando un usuario comienza a usar otra aplicación o cuando regresa a usar Eclipse, se escribe el tiempo del cambio en el log. 
 
-3. [Show a List of installed plugins](https://github.com/karlitrotski/CodingSpectator/issues/12)
+3) [Show a List of installed plugins](https://github.com/karlitrotski/CodingSpectator/issues/12)
    - __Antes:__ sin soporte.
    - __Ahora:__ Al iniciar eclipse se buscan todos los plug-ins actualmente instalados y los escribe la lista en el log.
 
