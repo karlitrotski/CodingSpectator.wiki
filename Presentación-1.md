@@ -81,7 +81,7 @@ Más informaciones en [[GitHub mini How To]].
 
 3. [Show a List of installed plugins](https://github.com/karlitrotski/CodingSpectator/issues/12)
    - __Antes:__ sin apoyo
-   - __Ahora:__ Al iniciar eclipse buscando todos los plug-ins actualmente instalados y los escribe en el log
+   - __Ahora:__ Al iniciar eclipse se buscan todos los plug-ins actualmente instalados y los escribe en el log
 
 ### En proceso (Planes)
 
