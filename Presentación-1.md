@@ -81,7 +81,7 @@ Más informaciones en [[GitHub mini How To]].
 
 3. [Show a List of installed plugins](https://github.com/karlitrotski/CodingSpectator/issues/12)
    - __Antes:__ sin apoyo
-   - __Ahora:__ está en última fase de implementación, ya sabemos dónde obtener esta información.
+   - __Ahora:__ Al iniciar eclipse buscando todos los plug-ins actualmente instalados y los escribe en el log
 
 ### En proceso (Planes)
 
@@ -121,7 +121,7 @@ Más informaciones en [[GitHub mini How To]].
    - __Desventajas:__ 
      - Cada evento tiene su propia letra. Y el conjunto de letras disponibles ya está casi vacío.
      - No es fácil tomar un archivo, importarlo en cualquier aplicación y hacer análisis. 
-   - __Ahora:__ hacemos refactoring de código para que podemos fácilmente agregar cualquier tipo de _writer_
+   - __Ahora:__ hacemos refactoring de código para que podemos fácilmente agregar cualquier tipo de      _writer_
 
 4. [Using of keyboard shortcuts](/karlitrotski/CodingSpectator/issues/14)
    - __Antes:__ sin apoyo
