@@ -79,6 +79,10 @@ Más informaciones en [[GitHub mini How To]].
    - __Antes:__ sin apoyo
    - __Ahora:__ cuando un usuario comienza a usar otra aplicación o cuando regresa a usar Eclipse, se escribe un el tiempo del cambio al log. 
 
+3. [Show a List of installed plugins](https://github.com/karlitrotski/CodingSpectator/issues/12)
+   - __Antes:__ sin apoyo
+   - __Ahora:__ está en última fase de implementación, ya sabemos dónde obtener esta información.
+
 ### En proceso (Planes)
 
 1. [Runtime errors](https://github.com/karlitrotski/CodingSpectator/issues/2)
@@ -96,11 +100,7 @@ Más informaciones en [[GitHub mini How To]].
    - __Planes:__
      - queremos saber que tipo de _quick-fix_ usuario tomó
 
-3. [Show a List of installed plugins](https://github.com/karlitrotski/CodingSpectator/issues/12)
-   - __Antes:__ sin apoyo
-   - __Ahora:__ está en última fase de implementación, ya sabemos dónde obtener esta información.
-
-4. [Write tracked data into XML file](/karlitrotski/CodingSpectator/issues/29)
+3. [Write tracked data into XML file](/karlitrotski/CodingSpectator/issues/29)
    - __Antes:__ la versión anterior tiene su propio formato de esta forma:
 
      ```
@@ -123,7 +123,7 @@ Más informaciones en [[GitHub mini How To]].
      - No es fácil tomar un archivo, importarlo en cualquier aplicación y hacer análisis. 
    - __Ahora:__ hacemos refactoring de código para que podemos fácilmente agregar cualquier tipo de _writer_
 
-5. [Using of keyboard shortcuts](/karlitrotski/CodingSpectator/issues/14)
+4. [Using of keyboard shortcuts](/karlitrotski/CodingSpectator/issues/14)
    - __Antes:__ sin apoyo
    - __Ahora:__ en proceso de investigación
  
