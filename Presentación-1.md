@@ -96,6 +96,10 @@ Más informaciones en [[GitHub mini How To]].
 2. [Presence and use of QuickFix](https://github.com/karlitrotski/CodingSpectator/issues/4)
 
    ![quickfix](https://cloud.githubusercontent.com/assets/465505/2823673/baf5b856-cf22-11e3-8447-24d9431a3d67.png)
+
+
+   ![quickfix2](https://cloud.githubusercontent.com/assets/6946322/2824938/b21c8fcc-cf3e-11e3-8540-b0f767f953ef.jpg)
+
    - __Antes:__ sin soporte.
    - __Ahora:__ 
      - escribimos cuándo cambia la cantidad de _íconos_ (sugerencia cómo arreglar un error)
