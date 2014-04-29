@@ -120,7 +120,7 @@ Más informaciones en [[GitHub mini How To]].
      ```
 
    - __Desventajas:__ 
-     - Cada evento tiene su propia letra. Y el conjunto de letras disponibles ya está casi vacío.
+     - Cada evento tiene su propia letra y además el conjunto de letras disponibles ya está casi vacío.
      - No es fácil tomar un archivo de log, importarlo en cualquier aplicación y hacer análisis. 
    - __Ahora:__ hay en progreso un proceso de refactoring de código para que podamos fácilmente agregar cualquier tipo de _writer_
 
