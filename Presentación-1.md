@@ -79,6 +79,8 @@ Más informaciones en [[GitHub mini How To]].
    - __Antes:__ sin soporte.
    - __Ahora:__ cuando un usuario comienza a usar otra aplicación o cuando regresa a usar Eclipse, se escribe el tiempo del cambio en el log. 
 
+   ![Gain / Lost Eclipse focus](https://cloud.githubusercontent.com/assets/7002877/2824368/8d8a5f6c-cf30-11e3-9a4e-afd61291f4a4.png)
+
 3) [Show a List of installed plugins](https://github.com/karlitrotski/CodingSpectator/issues/12)
    - __Antes:__ sin soporte.
    - __Ahora:__ Al iniciar eclipse se buscan todos los plug-ins actualmente instalados y escribe la lista en el log.
