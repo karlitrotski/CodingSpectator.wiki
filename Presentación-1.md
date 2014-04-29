@@ -25,7 +25,7 @@ Más informaciones en [[About CodingSpectator]].
    - Entonces es imposible planificar cual issues terminamos para cada milestone.
  - __Estrategia:__
    - La gente toma issues que les gusta y
-   - comienza investigación,
+   - comienza la investigación,
    - sigue desarrollo si es necesario,
    - Nota: En otras palabras no tenemos idea que alcanzamos :-)
 
@@ -34,7 +34,7 @@ Más informaciones en [[About CodingSpectator]].
 ### Desarrollo
 
  - Para cada issue creamos un `branch`,
- - cuando se termina el desarrollo, hacimos `merge` a `master`,
+ - cuando se termina el desarrollo, hacemos `merge` a `master`,
  - `master` tiene que funcionar siempre,
  - cuando terminamos trabajo, borramos el `branch`, porqué no sirve tener estos _punteros_ para siempre. Lo confunde a los programadores futuros. 
 
