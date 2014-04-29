@@ -86,6 +86,7 @@ Más informaciones en [[GitHub mini How To]].
    - __Ahora:__ Al iniciar eclipse se buscan todos los plug-ins actualmente instalados y escribe la lista en el log.
    - __Posibles mejoras:__ Mostrar los plug-ins organizados de alguna forma, por ejemplo por proveedor.
 
+   ![Lista de Plug-ins](https://cloud.githubusercontent.com/assets/465505/2830192/3db77a0c-cfac-11e3-837c-b2538d6133f1.png)
 
 ### En proceso (Planes)
 
@@ -113,24 +114,32 @@ Más informaciones en [[GitHub mini How To]].
    - __Antes:__ la versión anterior tiene su propio formato de esta forma:
 
      ```
-     <tiempo>#<código de evento>#más informaciones sobre el evento>...
-     l1397332439606#N/WithTestCases/bin/cl#1#1#
-     1397332440528#Crun#FactorialTest###0#
-     1397332480030#vFactorialTest#WithTestCases#
-     1397332480124#wFactorialTest#
-     1397332480436#AFactorialTest#cl.uchile.dcc.core.FactorialTest#testFactorial0#
-     1397332480436#BFactorialTest#Failure#
-     1397332480452#AFactorialTest#cl.uchile.dcc.core.FactorialTest#testFactorial2#
-     1397332480452#BFactorialTest#OK#
-     1397332480452#yFactorialTest#
-     1397332480452#c/WithTestCases/src/cl/uchile/dcc/core/FactorialTest.java#
-     1397332489593#
+     <código de evento>#más informaciones sobre el evento>...#<tiempo>#
+     l1397332439606#
+     N/WithTestCases/bin/cl#1#1#1397332440528#
+     Crun#FactorialTest###0#1397332480030#
+     vFactorialTest#WithTestCases#1397332480124#
+     wFactorialTest#1397332480436#
+     AFactorialTest#cl.uchile.dcc.core.FactorialTest#testFactorial0#1397332480436#
+     BFactorialTest#Failure#1397332480452#
+     AFactorialTest#cl.uchile.dcc.core.FactorialTest#testFactorial2#1397332480452#
+     BFactorialTest#OK#1397332480452#
+     yFactorialTest#1397332480452#
+     c/WithTestCases/src/cl/uchile/dcc/core/FactorialTest.java#1397332489593#     
      ```
 
    - __Desventajas:__ 
      - Cada evento tiene su propia letra y además el conjunto de letras disponibles ya está casi vacío.
      - No es fácil tomar un archivo de log, importarlo en cualquier aplicación y hacer análisis. 
-   - __Ahora:__ hay en progreso un proceso de refactoring de código para que podamos fácilmente agregar cualquier tipo de _writer_
+   - __Ahora:__ hay en progreso un proceso de refactoring de código para que podamos fácilmente agregar cualquier tipo de _writer_. Formato de documento podría ser en esta forma:
+
+    ```xml
+    <?xml version="1.0" encoding="UTF-8"?>
+    <document formatVersion="1" pluginVersion="1.1" releaseDate="2014-05-01">
+       <applicationStart timestamp="1397332439606" />
+       <!-- otros eventos -->
+   </document>
+   ```
 
 4. [Using of keyboard shortcuts](/karlitrotski/CodingSpectator/issues/14)
    - __Antes:__ sin soporte.
