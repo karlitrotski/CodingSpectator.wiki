@@ -105,7 +105,7 @@ Más informaciones en [[GitHub mini How To]].
      - escribimos cuándo cambia la cantidad de _íconos_ (sugerencia cómo arreglar un error)
      - escribimos cuándo ocurre una ventana con Quick-fix en sus opciones
    - __Planes:__
-     - queremos saber qué tipo de _quick-fix_ el usuario tomó
+     - queremos saber qué tipo de _quick-fix_ el usuario usó
 
 3. [Write tracked data into XML file](/karlitrotski/CodingSpectator/issues/29)
    - __Antes:__ la versión anterior tiene su propio formato de esta forma:
