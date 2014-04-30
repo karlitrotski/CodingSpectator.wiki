@@ -2,6 +2,7 @@
  - [SourceTree](http://www.sourcetreeapp.com) for Windows/Mac
  - GitHub for [Windows](https://windows.github.com)/[Mac](https://windows.github.com)
  - [`git` in terminal](http://git-scm.com)
+ - [TortoiseGit](https://code.google.com/p/tortoisegit/) for Windows
  - [others](http://git-scm.com/downloads/guis)
 
 # Git — Existing books, help, and tutorials
