@@ -1,5 +1,13 @@
 ## Lo que hemos hecho
 
+### [Runtime errors](/karlitrotski/CodingSpectator/issues/2)
+
+ `TODO:` ejemplo de log, explicar lo que hicimos, lo que se podría investigar más
+
+### [Browsing in the code](/karlitrotski/CodingSpectator/issues/10)
+
+ `TODO:` ejemplo de log, explicar la estructura de Eclipse, de ventanas, de pestañas, etc. (UML?)
+
 ## En proceso (Planes)
 
 ## Planes para la última parte
