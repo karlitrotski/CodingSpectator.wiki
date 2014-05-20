@@ -15,6 +15,7 @@
  - terminar lo que está en proceso y incluir todo listo a  `master`
  - limpiar los issues y escribir ideas de desarrollo futuro
  - limpiar páginas de wiki
+ - limpiar código
  - agregar pruebas (Test Cases) para tener mejor cobertura de nuevo código
 
 ## Demostración 
