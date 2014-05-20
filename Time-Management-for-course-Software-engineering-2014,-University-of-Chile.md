@@ -1,3 +1,5 @@
+@JurajKubelka: I suggest to delete it. 
+
 The project is led by students of [University of Chile](http://www.uchile.cl). The goal is to extend  [CodingSpectator](https://github.com/vazexqi/CodingSpectator) project.
 
 # Maintenance procedure
