@@ -53,3 +53,9 @@ Al momento de guardar el archivo, en el log se registra el nuevo marcador agrega
 ## Demostración 
 
  - demostración de lo que hemos hecho
+
+## Uso de los shortcuts 
+__Objetivo:__ Registrar en el log cuando se utiliza los ShortCuts y el nombre del comando que se ejecuta.
+
+   - __Antes:__ sin soporte.
+   - __Ahora:__ Cuando un programador utiliza los ShortCuts se escribe en el log el Símbolo "W" y seguidamente el ShortCut, el nombre del comando que se ejecuto ejemplo:"Crl+C->Copy"
