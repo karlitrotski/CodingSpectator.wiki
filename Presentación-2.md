@@ -38,11 +38,27 @@ Al momento de guardar el archivo, en el log se registra el nuevo marcador agrega
 
 ### [Show a List of installed plugins](/karlitrotski/CodingSpectator/issues/12)
 
+   - __Antes:__ sin soporte.
+   - __Presentación 1:__ Al iniciar eclipse se buscan todos los plug-ins actualmente instalados y escribe la lista en el log.
+   - __Ahora:__ El despliegue de los plug-ins se encuentra organizado por grupos ordenados alfabéticamente y dentro de cada grupo, los plug-ins también se presentan en orden alfabético.
+
+![Log_issue_12](http://i59.tinypic.com/ddhrau.jpg)
+
 ## En proceso (Planes)
 
 ### [Presence and use of QuickFix](/karlitrotski/CodingSpectator/issues/4)
 
  - Capturar y registrar en log las correcciones de QuickFix utilizadas por el programador.
+
+### [Plug-in usage](/karlitrotski/CodingSpectator/issues/13)
+
+ - __Objetivo:__ Detectar los plug-ins que se encuentran activos y los que dejan de estarlo.
+ - __Ciclo de vida de un Bundle:__
+
+![CicloDeVidaBundle](http://eclipsesource.com/blogs/wp-content/uploads/2013/01/osgi-lifecycle.png)
+
+ - Según lo conversado, se hará monitoreará el inicio del funcionamiento de los plug-ins y el final, con el fin de notificar únicamente en el caso que un plug-in inicie o cuando se detenga.
+ - El intervalo de tiempo entre cada monitoreo se fijó en X segundos, de acuerdo a lo investigado.
 
 ## Planes para la última parte
 
