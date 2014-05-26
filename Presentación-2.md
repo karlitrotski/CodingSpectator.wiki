@@ -38,7 +38,7 @@ Al momento de guardar el archivo, en el log se registra el nuevo marcador agrega
 
 ### [Show a List of installed plugins](/karlitrotski/CodingSpectator/issues/12)
 
-   - __Antes:__ sin soporte.
+   - __Antes:__ Sin soporte.
    - __Presentación 1:__ Al iniciar eclipse se buscan todos los plug-ins actualmente instalados y escribe la lista en el log.
    - __Ahora:__ El despliegue de los plug-ins se encuentra organizado por grupos ordenados alfabéticamente y dentro de cada grupo, los plug-ins también se presentan en orden alfabético.
 
