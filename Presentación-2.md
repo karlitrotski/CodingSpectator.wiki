@@ -40,7 +40,7 @@ Al momento de guardar el archivo, en el log se registra el nuevo marcador agrega
 
    - __Antes:__ Sin soporte.
    - __Presentación 1:__ Al iniciar eclipse se buscan todos los plug-ins actualmente instalados y se escribe la lista en el log.
-   - __Ahora:__ El despliegue de los plug-ins se encuentra organizado por grupos ordenados alfabéticamente de acuerdo al desarrollador y dentro de cada grupo, los plug-ins también se presentan en orden alfabético.
+   - __Ahora:__ El despliegue de los plug-ins se encuentra organizado por grupos ordenados alfabéticamente de acuerdo con su desarrollador y dentro de cada grupo, los plug-ins también se presentan en orden alfabético.
 
 Un ejemplo de lo mostrado por el log:
 
