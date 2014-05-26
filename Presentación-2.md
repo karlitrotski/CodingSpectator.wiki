@@ -8,7 +8,39 @@
 
  `TODO:` ejemplo de log, explicar la estructura de Eclipse, de ventanas, de pestañas, etc. (UML?)
 
+### [Presence and use of QuickFix](/karlitrotski/CodingSpectator/issues/4)
+
+__Objetivo:__ Registrar en el log cuando se genera/elimina un nuevo marcador de error.
+
+Un marcador de error es un ícono en el editor de eclipse que indica que existe un error en el código. Eclipse asocia el marcador a posibles correcciones que son ofrecidas al programador a través de la funcionalidad de QuickFix.
+   - __Antes:__ sin soporte.
+   - __Ahora:__ cuando un marcador de error aparece o desaparece se escribe en el log esta acción y se indica además la línea en la que ocurrió el error, el nombre del marcador, la descripción que muestra eclipse al programador y la ruta al archivo donde se registra este marcador.
+
+![untitled](https://cloud.githubusercontent.com/assets/6946322/3076023/6ea86d04-e3a9-11e3-8eb4-e809e329bf0b.jpg)
+
+   - __Ejemplo:__
+Inicialmente en el archivo game.java, que se encuentra guardado, existe un marcador de error sobre el identificador StringBuffer3.
+
+![presentation2_1](https://cloud.githubusercontent.com/assets/6946322/3078521/d65ce840-e475-11e3-9e07-9698d0fe7dd5.jpg)
+
+El programador realiza un cambio sobre el método Game4 generando un nuevo marcador (StringBuffer4).
+
+![presentation2_2](https://cloud.githubusercontent.com/assets/6946322/3078538/b9986fa8-e476-11e3-9621-cc3252418985.jpg)
+
+Al momento de guardar el archivo, en el log se registra el nuevo marcador agregado. Además debido a que Eclipse recrea totalmente la lista de marcadores existentes en el log esto se verá como una eliminación y creación inmediata del marcador existente (StringBuffer3).
+
+`Log:`
+`U`
+`2#7#1:StringBuffer3#StringBuffer3 cannot be resolved to a type#/RefactoringWorkbook/ch14-ttt/Game.java#`
+`2#11#1:StringBuffer4#StringBuffer4 cannot be resolved to a type#/RefactoringWorkbook/ch14-ttt/Game.java#`
+`1#7#1:StringBuffer3#StringBuffer3 cannot be resolved to a type#/RefactoringWorkbook/ch14-ttt/Game.java#`
+`1400974543105#`
+
 ## En proceso (Planes)
+
+### [Presence and use of QuickFix](/karlitrotski/CodingSpectator/issues/4)
+
+ - Capturar y registrar en log las correcciones de QuickFix utilizadas por el programador.
 
 ## Planes para la última parte
 
