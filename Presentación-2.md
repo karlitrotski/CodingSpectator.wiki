@@ -36,6 +36,8 @@ Al momento de guardar el archivo, en el log se registra el nuevo marcador agrega
 `1#7#1:StringBuffer3#StringBuffer3 cannot be resolved to a type#/RefactoringWorkbook/ch14-ttt/Game.java#`
 `1400974543105#`
 
+### [Show a List of installed plugins](/karlitrotski/CodingSpectator/issues/12)
+
 ## En proceso (Planes)
 
 ### [Presence and use of QuickFix](/karlitrotski/CodingSpectator/issues/4)
