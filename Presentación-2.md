@@ -3,14 +3,24 @@
 ### [Runtime errors](/karlitrotski/CodingSpectator/issues/2)
 
 - __Antes:__ Sin soporte.
-- __Ahora:__ Escribimos resultados cuando una aplicación termina con el símbolo 'S', con el siguiente formato: `S#launchMode#launchName#application#product#useProduct#exitValues`.
+- __Ahora:__ Escribimos resultados cuando una aplicación termina con el símbolo `S`, con el siguiente formato: `SlaunchMode#launchName#application#product#useProduct#exitValues#timestamp`.
 
   Para esto se creo la clase `TerminatedApplicationOperation` que extiende la clase ya existente `LaunchedApplicationOperation`.
 - __Ejemplo:__
-	
+
+   Con código como esto:
+```java
+	public static void main(String[] args) {
+		int [] values = {1, 2, 3};
+		int value = values[4]; // <-- java.lang.ArrayIndexOutOfBoundsException
+		System.out.println(value);
+	}
+```
+   se escribe en el log: `Srun#RuntimeErrorExample###0#__1__#1401189177819#`
+
 - __Posible mejoras:__
     - Escribir pruebas (test cases) para esta funcionalidad.
-    - Retornar stack traces para valores de salida distintos de "0".
+    - Retornar stack traces para valores de salida distintos de `0`.
 
 ### [Browsing in the code](/karlitrotski/CodingSpectator/issues/10)
 
