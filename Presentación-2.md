@@ -4,6 +4,8 @@
 
 - __Antes:__ Sin soporte.
 - __Ahora:__ Escribimos resultados cuando una aplicación termina con el símbolo 'S', con el siguiente formato: `S#launchMode#launchName#application#product#useProduct#exitValues`.
+
+  Para esto se creo la clase `TerminatedApplicationOperation` que extiende la clase ya existente `LaunchedApplicationOperation`.
 - __Ejemplo:__
 	
 - __Posible mejoras:__
@@ -21,7 +23,7 @@
 
   _Conceptos importantes: Workbench Page, Editor Part y View Part._ 
 
-  Se creó la clase PartOperation que registra los cambios de estado de las Editor Parts, con el siguiente formato:
+  Se creó la clase `PartOperation` que registra los cambios de estado de las Editor Parts, con el siguiente formato:
 	`@state#path#timestamp` 
 
   State puede ser "ACTIVATED", "OPENED","HIDDEN" o "VISIBLE".
