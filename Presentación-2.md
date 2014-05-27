@@ -139,12 +139,12 @@ __Objetivo:__ Registrar en el log cuando se utiliza los ShortCuts y el nombre de
  Una propuesta de actividades que queremos consultar con @rrobbes:
 
  - terminar lo que está en proceso y incluir todo listo a `master`
-   - definir dónde terminamos porqué siempre podríamos algo mejorar
-   - @rrobbes dice: *La importancia en navegación en código*
+   - __definir dónde terminamos__ porqué siempre podríamos algo mejorar
+   - @rrobbes dice: __La importancia en navegación en código__
  - limpiar los issues y escribir ideas de desarrollo futuro
  - limpiar páginas de wiki
  - limpiar código
- - *agregar pruebas* (Test Cases, SWTBot) para tener mejor cobertura de nuevo código
+ - __agregar pruebas__ (Test Cases, SWTBot) para tener mejor cobertura de nuevo código
 
 ## Demostración 
 
