@@ -2,7 +2,13 @@
 
 ### [Runtime errors](/karlitrotski/CodingSpectator/issues/2)
 
- `TODO:` ejemplo de log, explicar lo que hicimos, lo que se podría investigar más
+- __Antes:__ Sin soporte.
+- __Ahora:__ Escribimos resultados cuando una aplicación termina con el símbolo 'S', con el siguiente formato: `S#launchMode#launchName#application#product#useProduct#exitValues`.
+- __Ejemplo:__
+	
+- __Posible mejoras:__
+    - Escribir pruebas (test cases) para esta funcionalidad.
+    - Retornar stack traces para valores de salida distintos de "0".
 
 ### [Browsing in the code](/karlitrotski/CodingSpectator/issues/10)
 
@@ -27,7 +33,7 @@
     ```
 @OPENED#/WithTestCases/src/cl/uchile/dcc/core/Factorial.java#1400965747384#
 @VISIBLE#/WithTestCases/src/cl/uchile/dcc/core/Factorial.java#1400965747385#
-@ACTIVATED#/WithTestCases/src/cl/uchile/dcc/core/Factorial.java#1400965747462#R1400965750030#
+@ACTIVATED#/WithTestCases/src/cl/uchile/dcc/core/Factorial.java#1400965747462#
 ```
   - Registro cuando se abre un archivo y hay otros archivos abiertos:
     
@@ -35,7 +41,7 @@
 @OPENED#/WithTestCases/src/cl/uchile/dcc/core/FactorialTest.java#1400962362709#
 @HIDDEN#/WithTestCases/src/cl/uchile/dcc/core/RunTimeErrorExample.java#1400962362731#
 @VISIBLE#/WithTestCases/src/cl/uchile/dcc/core/FactorialTest.java#1400962362733#
-@ACTIVATED#/WithTestCases/src/cl/uchile/dcc/core/FactorialTest.java#1400962362838#R1400962364069#
+@ACTIVATED#/WithTestCases/src/cl/uchile/dcc/core/FactorialTest.java#1400962362838#
 ```
 - __Posible mejoras:__
   - Crear pruebas (test case) para la funcionalidad añadida.
