@@ -74,7 +74,8 @@ Un ejemplo de lo mostrado por el log:
 
  - demostración de lo que hemos hecho
 
-## Uso de los shortcuts 
+###[Uso de los shortcuts ](/karlitrotski/CodingSpectator/issues/14)
+
 __Objetivo:__ Registrar en el log cuando se utiliza los ShortCuts y el nombre del comando que se ejecuta.
 
    - __Antes:__ sin soporte.
