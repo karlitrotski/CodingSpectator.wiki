@@ -6,7 +6,42 @@
 
 ### [Browsing in the code](/karlitrotski/CodingSpectator/issues/10)
 
- `TODO:` ejemplo de log, explicar la estructura de Eclipse, de ventanas, de pestañas, etc. (UML?)
+- __Antes:__ Estaba implementado el registro de:
+  - La edición de un archivo, que se guarda con el simbolo'e' en el log.
+  - El cierre de un archivo, que se guarda con el símbolo 'c' en el log.
+  - Guardar un archivo, que se registra con el símbolo 's' en el log.
+
+- __Ahora:__ Se guarda el cambio de visualización de archivos abiertos.
+
+  _Conceptos importantes: Workbench Page, Editor Part y View Part._ 
+
+  Se creó la clase PartOperation que registra los cambios de estado de las Editor Parts, con el siguiente formato:
+	`@state#path#timestamp` 
+
+  State puede ser "ACTIVATED", "OPENED","HIDDEN" o "VISIBLE".
+
+- __Ejemplo:__
+	
+  - Registro cuando se abre una archivo y no hay otros archivos abiertos:
+    
+    ```
+@OPENED#/WithTestCases/src/cl/uchile/dcc/core/Factorial.java#1400965747384#
+@VISIBLE#/WithTestCases/src/cl/uchile/dcc/core/Factorial.java#1400965747385#
+@ACTIVATED#/WithTestCases/src/cl/uchile/dcc/core/Factorial.java#1400965747462#R1400965750030#
+```
+  - Registro cuando se abre un archivo y hay otros archivos abiertos:
+    
+    ```
+@OPENED#/WithTestCases/src/cl/uchile/dcc/core/FactorialTest.java#1400962362709#
+@HIDDEN#/WithTestCases/src/cl/uchile/dcc/core/RunTimeErrorExample.java#1400962362731#
+@VISIBLE#/WithTestCases/src/cl/uchile/dcc/core/FactorialTest.java#1400962362733#
+@ACTIVATED#/WithTestCases/src/cl/uchile/dcc/core/FactorialTest.java#1400962362838#R1400962364069#
+```
+- __Posible mejoras:__
+  - Crear pruebas (test case) para la funcionalidad añadida.
+  - Registrar navegación desde entidades hacia sus referencias.
+  - Registrar navegación en las View Parts.
+
 
 ### [Presence and use of QuickFix](/karlitrotski/CodingSpectator/issues/4)
 
