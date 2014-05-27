@@ -116,6 +116,19 @@ __Objetivo:__ Registrar en el log cuando se utiliza los ShortCuts y el nombre de
 
 ***
 
+### [Write tracked data into XML file](/karlitrotski/CodingSpectator/issues/29)
+
+__Objetivo:__  Escribir el log de salida de CodingSpectator en formato XML, y de esta forma hacerlo mas legible.
+
+   - __Antes:__ sin soporte.
+   - __Ahora:__ Se estudio la idea de hacer un refactoring para no solo agregar XML, si no que poder agregar fácilmente cualquier tipo de formato. Se concluyó que sin hacer un remodelamiento completo a la forma de escribiera imposible lograr esto, pues significaría un gran retroceso. Ademas habría que desechar el trabajo hecho en otros issues que se basaron en el formato anterior. Para la solución final se agregó 2 métodos a cada UserOperation: "generateXMLText" y "populateXMLTextChunk", para que funcionen de forma análoga a los actuales "generateSerializationText" y "populateTextChunk".
+
+Un ejemplo de lo mostrado por el log:
+
+![Log_issue_29](http://i61.tinypic.com/nf2xqu.png)
+
+***
+
 ## En proceso (Planes)
 
 ### [Presence and use of QuickFix](/karlitrotski/CodingSpectator/issues/4)
