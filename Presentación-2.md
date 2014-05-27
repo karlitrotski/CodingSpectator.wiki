@@ -21,6 +21,8 @@
     - Escribir pruebas (test cases) para esta funcionalidad.
     - Retornar stack traces para valores de salida distintos de `0`.
 
+***
+
 ### [Browsing in the code](/karlitrotski/CodingSpectator/issues/10)
 
 - __Antes:__ Estaba implementado el registro de:
@@ -61,6 +63,7 @@
   - Registrar navegación desde entidades hacia sus referencias.
   - Registrar navegación en las View Parts.
 
+***
 
 ### [Presence and use of QuickFix](/karlitrotski/CodingSpectator/issues/4)
 
@@ -90,6 +93,8 @@ Al momento de guardar el archivo, en el log se registra el nuevo marcador agrega
 `1#7#1:StringBuffer3#StringBuffer3 cannot be resolved to a type#/RefactoringWorkbook/ch14-ttt/Game.java#`
 `1400974543105#`
 
+***
+
 ### [Show a List of installed plugins](/karlitrotski/CodingSpectator/issues/12)
 
    - __Antes:__ Sin soporte.
@@ -99,6 +104,17 @@ Al momento de guardar el archivo, en el log se registra el nuevo marcador agrega
 Un ejemplo de lo mostrado por el log:
 
 ![Log_issue_12](http://i59.tinypic.com/ddhrau.jpg)
+
+***
+
+###[Uso de los shortcuts ](/karlitrotski/CodingSpectator/issues/14)
+
+__Objetivo:__ Registrar en el log cuando se utiliza los ShortCuts y el nombre del comando que se ejecuta.
+
+   - __Antes:__ sin soporte.
+   - __Ahora:__ Cuando un programador utiliza los ShortCuts se escribe en el log el Símbolo "W" y seguidamente el ShortCut, el nombre del comando que se ejecuto ejemplo:"Crl+C->Copy"
+
+***
 
 ## En proceso (Planes)
 
@@ -116,21 +132,20 @@ Un ejemplo de lo mostrado por el log:
  - Según lo conversado, se hará monitoreará el inicio del funcionamiento de los plug-ins y el final, con el fin de notificar únicamente en el caso que un plug-in inicie o cuando se detenga.
  - El intervalo de tiempo entre cada monitoreo se fijó en 150 segundos, de acuerdo a lo investigado y considerando que solo se escribirá de ser necesario.
 
+***
+
 ## Planes para la última parte
 
- - terminar lo que está en proceso y incluir todo listo a  `master`
+ Una propuesta de actividades que queremos consultar con @rrobbes:
+
+ - terminar lo que está en proceso y incluir todo listo a `master`
+   - definir dónde terminamos porqué siempre podríamos algo mejorar
+   - @rrobbes dice: *La importancia en navegación en código*
  - limpiar los issues y escribir ideas de desarrollo futuro
  - limpiar páginas de wiki
  - limpiar código
- - agregar pruebas (Test Cases) para tener mejor cobertura de nuevo código
+ - *agregar pruebas* (Test Cases, SWTBot) para tener mejor cobertura de nuevo código
 
 ## Demostración 
 
  - demostración de lo que hemos hecho
-
-###[Uso de los shortcuts ](/karlitrotski/CodingSpectator/issues/14)
-
-__Objetivo:__ Registrar en el log cuando se utiliza los ShortCuts y el nombre del comando que se ejecuta.
-
-   - __Antes:__ sin soporte.
-   - __Ahora:__ Cuando un programador utiliza los ShortCuts se escribe en el log el Símbolo "W" y seguidamente el ShortCut, el nombre del comando que se ejecuto ejemplo:"Crl+C->Copy"
