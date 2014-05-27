@@ -7,7 +7,6 @@
 
   Para esto se creo la clase `TerminatedApplicationOperation` que extiende la clase ya existente `LaunchedApplicationOperation`.
 - __Ejemplo:__
-
    Con código como esto:
 ```java
 	public static void main(String[] args) {
@@ -16,7 +15,7 @@
 		System.out.println(value);
 	}
 ```
-   se escribe en el log: `Srun#RuntimeErrorExample###0#__1__#1401189177819#`
+   se escribe en el log: `Srun#RuntimeErrorExample###0#__1__#1401189177819#`. La parte `__1__` (sin símbolos `_`) indica un error. Número `0` indica que aplicación terminó correctamente, orto número indica un error.
 
 - __Posible mejoras:__
     - Escribir pruebas (test cases) para esta funcionalidad.
@@ -25,11 +24,13 @@
 ### [Browsing in the code](/karlitrotski/CodingSpectator/issues/10)
 
 - __Antes:__ Estaba implementado el registro de:
-  - La edición de un archivo, que se guarda con el simbolo'e' en el log.
-  - El cierre de un archivo, que se guarda con el símbolo 'c' en el log.
-  - Guardar un archivo, que se registra con el símbolo 's' en el log.
+  - La edición de un archivo, que se guarda con el símbolo `e` en el log.
+  - El cierre de un archivo, que se guarda con el símbolo `c` en el log.
+  - Guardar un archivo, que se registra con el símbolo `s` en el log.
 
 - __Ahora:__ Se guarda el cambio de visualización de archivos abiertos.
+
+  ![eclipse structure](https://cloud.githubusercontent.com/assets/465505/3091539/e069a772-e59e-11e3-9b30-ff2f8a79dff4.png)
 
   _Conceptos importantes: Workbench Page, Editor Part y View Part._ 
 
