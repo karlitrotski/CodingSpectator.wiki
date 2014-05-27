@@ -60,7 +60,7 @@ Un ejemplo de lo mostrado por el log:
 ![CicloDeVidaBundle](http://eclipsesource.com/blogs/wp-content/uploads/2013/01/osgi-lifecycle.png)
 
  - Según lo conversado, se hará monitoreará el inicio del funcionamiento de los plug-ins y el final, con el fin de notificar únicamente en el caso que un plug-in inicie o cuando se detenga.
- - El intervalo de tiempo entre cada monitoreo se fijó en X segundos, de acuerdo a lo investigado.
+ - El intervalo de tiempo entre cada monitoreo se fijó en 3 segundos, de acuerdo a lo investigado.
 
 ## Planes para la última parte
 
