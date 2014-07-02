@@ -4,7 +4,7 @@
 
 [[GitHub mini How To]]: basic information about Git, GitHub, Markdown, commits.
 
-[[Contributing to CodingSpectator]]: how to build, how to solve **known errors**, how to contribute.
+[[Contributing to CodingSpectator]]: **how to compile**, how to solve **known errors**, how to contribute.
 
 [[General information about source code]]: any information about source code which can serve us
 
