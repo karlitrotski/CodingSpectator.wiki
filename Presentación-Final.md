@@ -37,6 +37,11 @@ Y también en XML:
 
 _sólo brevemente, para sumar este semestre_
 
+   - __Quick-Fix:__ 
+      - Registrar eventos de creación y eliminación de marcadores de error que suponen errores en el código introducidos por el programador.
+      - Registrar invocaciones a quick-fix a través de marcadores de error, que nos dan una idea de que el programador está consultando las propuestas de corrección de quick-fix, así no las use.
+      - Registrar el uso de quick-fix que nos indica cuándo un programador acepta una corrección de quick-fix y no corrige manualmente.
+
 ***
 
 ## Posible mejoras, cosas pendientes
