@@ -2,6 +2,8 @@
 
 [[Integrantes]]: Integrantes del proyecto
 
+[[About CodingSpectator]]
+
 [[GitHub mini How To]]: basic information about Git, GitHub, Markdown, commits.
 
 [[Contributing to CodingSpectator]]: **how to compile**, how to solve **known errors**, how to contribute.
@@ -13,8 +15,6 @@
 [[Related projects]]: projects where we can search for solutions
 
 [[Casos de Uso]]
-
-[[About CodingSpectator]]: Wiki sobre el proyecto según el formato pedido en el curso.
 
 # Pages of the forked project
 
