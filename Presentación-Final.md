@@ -40,5 +40,9 @@ _sólo brevemente, para sumar este semestre_
 ***
 
 ## Posible mejoras, cosas pendientes
+   - __Quick-Fix:__ 
+      - Se consideró marcadores de error y se trabajó con ellos (que son un tipo de anotación), pero también existen anotaciones de texto, donde también se invoca a quick-fix, es una posible mejora incluir esta fuente de información.
+      - Existen más tipos de marcadores como los de advertencia o bookmarks cuyo uso se podrían incluir.
+      - Registrar el uso del asistente de contenido (content assist).
 
 ## Demostración
