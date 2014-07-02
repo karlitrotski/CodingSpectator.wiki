@@ -18,6 +18,18 @@ La invocación a quick-fix se la realiza haciendo click sobre un marcador de err
 ![screen shot 2014-07-02 at 13 18 27](https://cloud.githubusercontent.com/assets/6946322/3459466/f704b596-020c-11e4-9090-87dd85721f7c.png)
 
 ### [Quick-Fix Usage](/karlitrotski/CodingSpectator/issues/37)
+__Objetivo:__ Guardar en el log la corrección utilizada por el usuario de la lista de correcciones propuestas por quick-fix.
+
+![screen shot 2014-07-02 at 13 23 03](https://cloud.githubusercontent.com/assets/6946322/3459671/90a3774e-020f-11e4-9e20-b792b8f9cec6.png)
+
+   - __Antes:__ sin soporte.
+   - __Ahora:__ cuando un usuario hace doble clic sobre una corrección proporcionada por quick-fix, se escribe en el log el símbolo generado, corrección seleccionada y el timestamp.
+
+![screen shot 2014-07-02 at 13 26 27](https://cloud.githubusercontent.com/assets/6946322/3459686/ab220ac2-020f-11e4-8958-207814f4b554.png)
+
+Y también en XML:
+
+![screen shot 2014-07-02 at 13 28 21](https://cloud.githubusercontent.com/assets/6946322/3459693/be7a9814-020f-11e4-8c65-5fd6269fcff2.png)
 
 ***
 
