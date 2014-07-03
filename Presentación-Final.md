@@ -1,3 +1,27 @@
+## Introducción
+
+### Métricas de este proyecto
+ - 10 Integrantes
+ - 59 sub-proyectos
+ - 5360 java archives (clases and interfaces)
+ - 363.414 lineas de código únicas, 1.531.905 lineas de código en total
+
+### Áreas de nuestro avance
+
+ - navegación
+   - en código
+   - en otras pestañas (Package Browser, Outline, ...)
+ - uso de Eclipse
+   - uso de menú, iconos, shortcuts
+   - Plug-ins instalados
+ - errores en código
+   - resultados de JUnit tests
+   - Uso de Quick-Fix
+ - manutención
+   - nuevo formato de log
+   - mejoras de Unit Tests
+   - instalación por internet
+
 ## Lo que hemos hecho en la última etapa
 
 ### [Write tracked data into XML file] (/karlistrotski/CodingSpectator/issues/29)
