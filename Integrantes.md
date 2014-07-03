@@ -8,6 +8,6 @@
 - Sánchez Ruiz, Sebastián Ignacio: @sesanchez
 
 ## Postgrado
-- Teo Chambilla Aquino: @tchambil 
+- Teofilo Chambilla Aquino: @tchambil 
 - Juraj Kubelka: @JurajKubelka 
 - Joffre Yagual: @joffreyc85 
