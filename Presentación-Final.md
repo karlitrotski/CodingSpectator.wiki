@@ -126,8 +126,8 @@ __Objetivo:__
 
 __Objetivo:__
 Monitorear el estado de los plugins.
-- Antes: sin soporte.
-- Ahora: monitorea el estado cada 150 segundos y guarda los cambios en el log.
+- __Antes:__ sin soporte.
+- __Ahora:__ monitorea el estado cada 150 segundos y guarda los cambios en el log.
 
 ![holi](https://cloud.githubusercontent.com/assets/5553999/3473625/2498fad0-02da-11e4-91ab-aae9c3dd053d.png)
 
