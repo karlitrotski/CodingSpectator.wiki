@@ -122,6 +122,8 @@ __Objetivo:__
 
 ![format xml](https://cloud.githubusercontent.com/assets/7002877/3464750/6d2405ae-0255-11e4-93eb-e2e39bc605aa.png)
 
+![holi](https://cloud.githubusercontent.com/assets/5553999/3473625/2498fad0-02da-11e4-91ab-aae9c3dd053d.png)
+
 ### [Testing and Code Cleaning](/karlitrotski/CodingSpectator/issues/35)
 __Objetivo:__ 
 - Mejorar la cobertura de los test: Para esto se usa SWTBot, el cual permite testear funciones de interfaz.
