@@ -122,7 +122,7 @@ __Objetivo:__
 
 ![format xml](https://cloud.githubusercontent.com/assets/7002877/3464750/6d2405ae-0255-11e4-93eb-e2e39bc605aa.png)
 
-### Plugin Usage
+### [Plugin Usage](/karlitrotski/CodingSpectator/issues/13)
 
 __Objetivo:__
 Monitorear el estado de los plugins.
