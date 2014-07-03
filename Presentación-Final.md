@@ -70,5 +70,7 @@ __Objetivo:__
   - __Sub Menu:__  No ha sido factible escribir el nombre de los sub menús de los View.
   - __Icons:__  No ha sido factible escribir el nombre de los iconos de los View(No ejecuta ningún comando).
   - __buton:__ Escribir el nombre de los boton, de las subventanas(sugerencia de @rrobbes).
-   
+
+ ***
+
 ## Demostración
