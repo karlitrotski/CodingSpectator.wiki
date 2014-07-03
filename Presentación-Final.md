@@ -1,6 +1,29 @@
 ## Lo que hemos hecho en la última etapa
 
 ### [Source Code Navigation](/karlitrotski/CodingSpectator/issues/32)
+- __Objetivo:__ Registrar la navegación en las _View Part_. Escribir en el log el nombre de la _View Part_ seleccionada, y escribir la sección de la _View Part_ seleccionada. 
+- __Antes:__ Sin soporte. Registrar el nombre de la _View Part_ es análogo al registro de las _Edit Part_.
+- __Ahora:__ 
+  - Se registra el cambio en la visualización de _View Parts_. 
+  Se creó la clase `ViewPartOperation` que registra los cambios de estado de las _View Parts_, con el siguiente formato: `%state#title#timestamp`.
+  
+    State puede ser "ACTIVATED", "OPENED","HIDDEN" o "VISIBLE".
+    
+    Registro en log:
+    ```
+    #%ACTIVATED#Project Explorer#1404383687452#R1404383693941#
+    ```
+    Registro en XML:
+    
+  - Se registra cambio de la selección 
+    
+    Registro en log:
+    ```
+#%ACTIVATED#Outline#1404384979928
+#*class org.eclipse.jdt.internal.ui.javaeditor.JavaOutlinePage$JavaOutlineViewer#1
+#cl.uchile.dcc.core.FactorialTest.testFactorial1() : void - WithTestCases/src#1404384980030#
+    ```
+    Registro en XML:
 
 ### [Quick-Fix Invocation](/karlitrotski/CodingSpectator/issues/39)
 __Objetivo:__ Extender la información almacenada en el log cuando ocurre una invocación a quick-fix.
@@ -33,25 +56,6 @@ Y también en XML:
 
 ***
 
-## Lo que hemos hecho este semestre
-
-_sólo brevemente, para sumar este semestre_
-
-   - __Quick-Fix:__ 
-      - Registrar eventos de creación y eliminación de marcadores de error que suponen errores en el código introducidos por el programador.
-      - Registrar invocaciones a quick-fix a través de marcadores de error, que nos dan una idea de que el programador está consultando las propuestas de corrección de quick-fix, así no las use.
-      - Registrar el uso de quick-fix que nos indica cuándo un programador acepta una corrección de quick-fix y no corrige manualmente.
-
-***
-
-## Posible mejoras, cosas pendientes
-   - __Quick-Fix:__ 
-      - Se consideró marcadores de error y se trabajó con ellos (que son un tipo de anotación), pero también existen anotaciones de texto, donde también se invoca a quick-fix, es una posible mejora incluir esta fuente de información.
-      - Existen más tipos de marcadores como los de advertencia o bookmarks cuyo uso se podrían incluir.
-      - Registrar el uso del asistente de contenido (content assist).
-
-***
-
 ### [Usage of menu, context menu, and icons](/karlitrotski/CodingSpectator/issues/33)
 
 __Objetivo:__  
@@ -65,12 +69,35 @@ __Objetivo:__
 (format xml)
 
 ![format xml](https://cloud.githubusercontent.com/assets/7002877/3464750/6d2405ae-0255-11e4-93eb-e2e39bc605aa.png)
+
 ## Lo que hemos hecho este semestre
+
+_sólo brevemente, para sumar este semestre_
+
+   - __Quick-Fix:__ 
+      - Registrar eventos de creación y eliminación de marcadores de error que suponen errores en el código introducidos por el programador.
+      - Registrar invocaciones a quick-fix a través de marcadores de error, que nos dan una idea de que el programador está consultando las propuestas de corrección de quick-fix, así no las use.
+      - Registrar el uso de quick-fix que nos indica cuándo un programador acepta una corrección de quick-fix y no corrige manualmente.
+   - __Browsing in the code:__
+      - Registrar cambios en la visualización de _Edit Parts_ y _View Parts_.
+      - Registrar cambios en la selección en _Edit Parts_ y _View Parts_.
+
+
+***
+
 ## Posible mejoras, cosas pendientes
-  - __Sub Menu:__  No ha sido factible escribir el nombre de los sub menús de los View.
-  - __Icons:__  No ha sido factible escribir el nombre de los iconos de los View(No ejecuta ningún comando).
-  - __buton:__ Escribir el nombre de los boton, de las subventanas(sugerencia de @rrobbes).
+   - __Quick-Fix:__ 
+      - Se consideró marcadores de error y se trabajó con ellos (que son un tipo de anotación), pero también existen anotaciones de texto, donde también se invoca a quick-fix, es una posible mejora incluir esta fuente de información.
+      - Existen más tipos de marcadores como los de advertencia o bookmarks cuyo uso se podrían incluir.
+      - Registrar el uso del asistente de contenido (content assist).
+   - __Browsing in the code:__
+      - Reparar la duplicación de eventos al cambiar la selección.
+      - Reparar la perdida de información cuando Outline está cerrado.
+   - __Usage of menu:__
+      - __Sub Menu:__  No ha sido factible escribir el nombre de los sub menús de los View.
+      - __Icons:__  No ha sido factible escribir el nombre de los iconos de los View(No ejecuta ningún comando).
+      - __buton:__ Escribir el nombre de los boton, de las subventanas(sugerencia de @rrobbes).
 
- ***
 
+***
 ## Demostración
