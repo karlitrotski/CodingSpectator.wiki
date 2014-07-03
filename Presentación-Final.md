@@ -11,12 +11,16 @@
     State puede ser "ACTIVATED", "OPENED","HIDDEN" o "VISIBLE".
     - Ejemplo:
 
+    ![selection1](https://cloud.githubusercontent.com/assets/6993759/3472940/d7e7c020-02d1-11e4-88df-b1260a9867d3.png)
+    
     Registro en log:
     ```
     #%ACTIVATED#Project Explorer#1404383687452#R1404383693941#
     ```
     Registro en XML:
     
+    ![xml1](https://cloud.githubusercontent.com/assets/6993759/3472682/9925bb10-02ce-11e4-8e6f-58d5cf0c69e1.png)
+  
   - Se registran los cambios de la selección dentro de las  _View Parts_ y parcialmente dentro de las _Edit Parts_. 
   
     Se creó la clase `SelectionChangeOperation` que registra los cambios de selección en las _View Parts_, con el siguiente formato: `*sourceName#numOfSel#selection#timestamp`. 
@@ -24,6 +28,7 @@
     Esta clase también registra los cambios de selección en las _Edit Parts_ cuando outline está abierto ([Define where in source code is cursor](/karlitrotski/CodingSpectator/issues/34)).
     - Ejemplo:
 
+    ![selection2](https://cloud.githubusercontent.com/assets/6993759/3472898/643104fc-02d1-11e4-91cc-bb873bb963c2.png)
     Registro en log:
     ```
 #%ACTIVATED#Outline#1404384979928
@@ -32,7 +37,7 @@
     ```
     Registro en XML:
 
-
+    ![xml2](https://cloud.githubusercontent.com/assets/6993759/3472682/9925bb10-02ce-11e4-8e6f-58d5cf0c69e1.png)
 ### [Quick-Fix Invocation](/karlitrotski/CodingSpectator/issues/39)
 __Objetivo:__ Extender la información almacenada en el log cuando ocurre una invocación a quick-fix.
 La invocación a quick-fix se la realiza haciendo click sobre un marcador de error en la regla.
