@@ -79,7 +79,10 @@ __Objetivo:__
 ![format xml](https://cloud.githubusercontent.com/assets/7002877/3464750/6d2405ae-0255-11e4-93eb-e2e39bc605aa.png)
 
 ### [Testing and Code Cleaning](/karlitrotski/CodingSpectator/issues/35)
-__Objetivo:__ Mejorar la cobertura de los test. Limpiar código. Reparar errores y hacer los refactoring necesarios.
+__Objetivo:__ 
+- Mejorar la cobertura de los test: Para esto se usa SWTBot, el cual permite testear funciones de interfaz.
+- Limpiar código
+- Reparar errores y hacer los refactoring necesarios.
 ## Lo que hemos hecho este semestre
 
 _sólo brevemente, para sumar este semestre_
