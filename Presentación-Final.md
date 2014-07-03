@@ -1,5 +1,20 @@
 ## Lo que hemos hecho en la última etapa
 
+### [Write tracked data into XML file] (/karlistrotski/CodingSpectator/issues/29)
+- __Objetivo:__ Escribir el log de salida de CodingSpectator en formato XML para hacerlo más legible. Además de generar un archivo de log por sesión y escribir en varios formatos a la vez.
+
+- __Antes:__ En la presentación anterior se logró escribir en formato XML (en vertical). Solo se soportaba un formato a la vez y se generaba un solo log.
+
+- __Ahora:__
+  - Se ponen los atributos de forma horizontal y los tag en forma vertical.
+  - Se soporta la escritura de varios formatos a la vez. Por ahora XML y el formato de CodingSpectator original.
+  - Se genera un archivo por sesión de Eclipse. Estos archivos se guardan en su respectiva carpeta con el nombre del formato.
+
+Nuevas Carpetas y Archivos generados:
+
+![Carpetas](https://cloud.githubusercontent.com/assets/7001295/3473256/dbf99982-02d5-11e4-8d90-c1978e947dca.png)
+![Archivos](https://cloud.githubusercontent.com/assets/7001295/3473260/e9dfb4dc-02d5-11e4-8f8c-c3699fe477e2.png)
+
 ### [Source Code Navigation](/karlitrotski/CodingSpectator/issues/32)
 - __Objetivo:__ Registrar la navegación en las _View Part_. Escribir en el log el nombre de la _View Part_ seleccionada, y escribir la sección de la _View Part_ seleccionada. 
 - __Antes:__ Sin soporte. Registrar el nombre de la _View Part_ es análogo al registro de las _Edit Part_.
