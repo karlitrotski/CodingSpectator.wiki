@@ -83,6 +83,7 @@ __Objetivo:__
 - Mejorar la cobertura de los test: Para esto se usa SWTBot, el cual permite testear funciones de interfaz.
 - Limpiar código
 - Reparar errores y hacer los refactoring necesarios.
+
 ## Lo que hemos hecho este semestre
 
 _sólo brevemente, para sumar este semestre_
@@ -94,6 +95,10 @@ _sólo brevemente, para sumar este semestre_
    - __Browsing in the code:__
       - Registrar cambios en la visualización de _Edit Parts_ y _View Parts_.
       - Registrar cambios en la selección en _Edit Parts_ y _View Parts_.
+   - __Plugins:__
+      - Registrar plugins de Eclipse
+      - Monitorear estados de los plugins de Eclipse
+
 
 
 ***
