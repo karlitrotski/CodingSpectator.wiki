@@ -67,4 +67,8 @@ __Objetivo:__
 ![format xml](https://cloud.githubusercontent.com/assets/7002877/3464750/6d2405ae-0255-11e4-93eb-e2e39bc605aa.png)
 ## Lo que hemos hecho este semestre
 ## Posible mejoras, cosas pendientes
+  - __Sub Menu:__  No ha sido factible escribir el nombre de los sub menús de los View.
+  - __Icons:__  No ha sido factible escribir el nombre de los iconos de los View(No ejecuta ningún comando).
+  - __buton:__ Escribir el nombre de los boton, de las subventanas(sugerencia de @rrobbes).
+   
 ## Demostración
