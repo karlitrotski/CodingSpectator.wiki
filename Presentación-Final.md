@@ -5,7 +5,8 @@
 - __Antes:__ Sin soporte. Registrar el nombre de la _View Part_ es análogo al registro de las _Edit Part_.
 - __Ahora:__ 
   - Se registra el cambio en la visualización de _View Parts_. 
-  Se creó la clase `ViewPartOperation` que registra los cambios de estado de las _View Parts_, con el siguiente formato: `%state#title#timestamp`. 
+    
+    Se creó la clase `ViewPartOperation` que registra los cambios de estado de las _View Parts_, con el siguiente formato: `%state#title#timestamp`. 
   
     State puede ser "ACTIVATED", "OPENED","HIDDEN" o "VISIBLE".
     - Ejemplo:
@@ -16,8 +17,11 @@
     ```
     Registro en XML:
     
-  - Se registran los cambios de la selección dentro de las  _View Parts_ y parcialmente dentro de las _Edit Parts_.
-  Se creó la clase `SelectionChangeOperation` que registra los cambios de selección en las _View Parts_, con el siguiente formato: `*sourceName#numOfSel#selection#timestamp`. Esta clase también registra los cambios de selección en las _Edit Parts_ cuando outline está abierto ([Define where in source code is cursor](/karlitrotski/CodingSpectator/issues/34)).
+  - Se registran los cambios de la selección dentro de las  _View Parts_ y parcialmente dentro de las _Edit Parts_. 
+  
+    Se creó la clase `SelectionChangeOperation` que registra los cambios de selección en las _View Parts_, con el siguiente formato: `*sourceName#numOfSel#selection#timestamp`. 
+  
+    Esta clase también registra los cambios de selección en las _Edit Parts_ cuando outline está abierto ([Define where in source code is cursor](/karlitrotski/CodingSpectator/issues/34)).
     - Ejemplo:
 
     Registro en log:
@@ -101,7 +105,7 @@ _sólo brevemente, para sumar este semestre_
       - __Sub Menu:__  No ha sido factible escribir el nombre de los sub menús de los View.
       - __Icons:__  No ha sido factible escribir el nombre de los iconos de los View(No ejecuta ningún comando).
       - __buton:__ Escribir el nombre de los boton, de las subventanas(sugerencia de @rrobbes).
-
+   - __Testear el 100% de las nuevas propiedades__
 
 ***
 ## Demostración
