@@ -1,7 +1,5 @@
 # Information for the students of the course Software engineering 2014, University of Chile
 
-[[Integrantes]]: Integrantes del proyecto
-
 [[About CodingSpectator]]
 
 [[GitHub mini How To]]: basic information about Git, GitHub, Markdown, commits.
