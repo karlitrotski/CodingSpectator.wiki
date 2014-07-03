@@ -10,9 +10,9 @@ _CodingSpectator en ejecución, es la pequeña "I" en la parte inferior de eclip
 ***
 
 
-* Descripción del Software
+* [Descripción del Software](https://github.com/karlitrotski/CodingSpectator/wiki/Descripcion)
 
-* Subproyectos
+* [[Subproyectos]]
 
 * [Cómo compilar](https://github.com/karlitrotski/CodingSpectator/wiki/Contributing-to-CodingSpectator)
 
