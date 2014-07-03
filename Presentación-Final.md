@@ -123,6 +123,12 @@ __Objetivo:__
 ![format xml](https://cloud.githubusercontent.com/assets/7002877/3464750/6d2405ae-0255-11e4-93eb-e2e39bc605aa.png)
 
 ### Plugin Usage
+
+__Objetivo:__
+Monitorear el estado de los plugins.
+- Antes: sin soporte.
+- Ahora: monitorea el estado cada 150 segundos y guarda los cambios en el log.
+
 ![holi](https://cloud.githubusercontent.com/assets/5553999/3473625/2498fad0-02da-11e4-91ab-aae9c3dd053d.png)
 
 ### [Testing and Code Cleaning](/karlitrotski/CodingSpectator/issues/35)
