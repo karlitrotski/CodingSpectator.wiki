@@ -1,4 +1,5 @@
 @JurajKubelka: I suggest to delete it. 
+Update: After the initial work we have started to use milestones and issues even for the communication and this page has get obsolete.
 
 The project is led by students of [University of Chile](http://www.uchile.cl). The goal is to extend  [CodingSpectator](https://github.com/vazexqi/CodingSpectator) project.
 
