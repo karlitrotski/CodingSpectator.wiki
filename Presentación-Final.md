@@ -5,18 +5,21 @@
 - __Antes:__ Sin soporte. Registrar el nombre de la _View Part_ es análogo al registro de las _Edit Part_.
 - __Ahora:__ 
   - Se registra el cambio en la visualización de _View Parts_. 
-  Se creó la clase `ViewPartOperation` que registra los cambios de estado de las _View Parts_, con el siguiente formato: `%state#title#timestamp`.
+  Se creó la clase `ViewPartOperation` que registra los cambios de estado de las _View Parts_, con el siguiente formato: `%state#title#timestamp`. 
   
     State puede ser "ACTIVATED", "OPENED","HIDDEN" o "VISIBLE".
-    
+    - Ejemplo:
+
     Registro en log:
     ```
     #%ACTIVATED#Project Explorer#1404383687452#R1404383693941#
     ```
     Registro en XML:
     
-  - Se registra cambio de la selección 
-    
+  - Se registran los cambios de la selección dentro de las  _View Parts_ y parcialmente dentro de las _Edit Parts_.
+  Se creó la clase `SelectionChangeOperation` que registra los cambios de selección en las _View Parts_, con el siguiente formato: `*sourceName#numOfSel#selection#timestamp`. Esta clase también registra los cambios de selección en las _Edit Parts_ cuando outline está abierto ([Define where in source code is cursor](/karlitrotski/CodingSpectator/issues/34)).
+    - Ejemplo:
+
     Registro en log:
     ```
 #%ACTIVATED#Outline#1404384979928
@@ -24,6 +27,7 @@
 #cl.uchile.dcc.core.FactorialTest.testFactorial1() : void - WithTestCases/src#1404384980030#
     ```
     Registro en XML:
+
 
 ### [Quick-Fix Invocation](/karlitrotski/CodingSpectator/issues/39)
 __Objetivo:__ Extender la información almacenada en el log cuando ocurre una invocación a quick-fix.
