@@ -50,4 +50,21 @@ _sólo brevemente, para sumar este semestre_
       - Existen más tipos de marcadores como los de advertencia o bookmarks cuyo uso se podrían incluir.
       - Registrar el uso del asistente de contenido (content assist).
 
+***
+
+### [Usage of menu, context menu, and icons](/karlitrotski/CodingSpectator/issues/33)
+
+__Objetivo:__  
+- Escribir nombre de MainMenu, Context Menu, icons ToolBar, commad Name y CommandId.
+- También se debe escribir  el nombre del views  o editor donde se ejecuta el context Menu.
+- __Antes:__ sin soporte.
+- __Ahora:__ Cuando un usuario uso de los menus o context menu e iconos del toolbar se escribe en el log y formato xml y el timestamp. 
+(Format log)
+![](https://cloud.githubusercontent.com/assets/7002877/3238365/1cabe774-f0f6-11e3-8ddf-6419dcb6479d.png)
+
+(format xml)
+
+![format xml](https://cloud.githubusercontent.com/assets/7002877/3464750/6d2405ae-0255-11e4-93eb-e2e39bc605aa.png)
+## Lo que hemos hecho este semestre
+## Posible mejoras, cosas pendientes
 ## Demostración
