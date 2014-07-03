@@ -18,3 +18,13 @@ _CodingSpectator en ejecución, es la pequeña "I" en la parte inferior de eclip
 
 * [Integrantes](https://github.com/karlitrotski/CodingSpectator/wiki/Integrantes)
 
+
+***
+
+### Presentaciones:
+
+* [[Presentación 1]]
+
+* [[Presentación 2]]
+
+* [[Presentación Final]]
