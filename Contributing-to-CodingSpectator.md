@@ -76,6 +76,10 @@ If you have that kind of errors, see [page](http://javarevisited.blogspot.com/20
 
 Or it is better to set in `Help` / `Preferences` / `Java/Compiler`, property `Compiler compliance level` to `1.6`. 
 
+## Problem: failed to create task or type eclipse.refreshLocal
+
+See [page](http://www.srccodes.com/p/article/34/problem-failed-to-create-task-or-type-eclipse-refreshlocal).
+
 ## Unknown resolutions
 
 For now those errors do not affect build process. I can successfully build it, run it, and test it. If anybody know how to solve them, please edit this page and inform us. Usually they disappear after yet another `Clean all`, `Build All` iteration.
