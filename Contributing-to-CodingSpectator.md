@@ -12,6 +12,7 @@ You can follow this [instructions](https://github.com/vazexqi/CodingSpectator/wi
  - ensure that you use Java 1.6
    - in Eclipse Preferences / Java / Installed JREs, there is Java 1.6 selected, and
    - in Execution Environments below all environments (except JavaSE-1.7) has a compatible JRE selected
+   - in Eclipse Preferences / Java / Compiler, the compiler compliance level is set to 1.6
 
 # Possible errors
 
