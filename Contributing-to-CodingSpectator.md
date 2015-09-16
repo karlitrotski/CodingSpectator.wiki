@@ -6,6 +6,13 @@ Up-to-date information is on the [original page](https://github.com/vazexqi/Codi
 
 You can follow this [instructions](https://github.com/vazexqi/CodingSpectator/wiki/Contributing-to-CodingSpectator)
 
+# Important checks
+
+ - be sure you use the right Eclipse version
+ - ensure that you use Java 1.6
+   - in Eclipse Preferences / Java / Installed JREs, there is Java 1.6 selected, and
+   - in Execution Environments below all environments (except JavaSE-1.7) has a compatible JRE selected
+
 # Possible errors
 
 [Juraj](https://github.com/JurajKubelka): If I ignore an _API baseline_ error, I have only the expected error about _execution environment_ (see below). And yes, I have about 2000 warnings :-)
