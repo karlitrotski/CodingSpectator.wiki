@@ -26,7 +26,13 @@ You can follow this [instructions](https://github.com/vazexqi/CodingSpectator/wi
 
 # How to run code after successful build
 
-
+ 1. Go to menu `Run`, `Run Configurations...`, and choose `Usage Data Monitoring (Local)`,
+ 2. Option `Run a product:` should be set to `org.eclipse.platform.ide`,
+ 3. `Runtime JRE` should be set into `Java 1.6.0 ...`,
+ 2. if you use Apple OS X, you need to add `-XstartOnFirstThread` into `Arguments`,
+ 3. validate plugins in `Plug-ins` tab; all `Workspace! plug-ins should be selected, all `Target Platform` should be selected (you can get rid of `org.eclipse.pp.usagedata.*` packages,
+ 4. press `Apply` to accept changes and press `Run` to execute the Eclipse,
+ 5. Eclipse with a blue `I` icon at the bottom should appear; check used plug-ins in `About Eclipse Platform`, `Installation Details`, `Plug-ins` dialog where you should find a lot of `edu.illinois.*` plug-ins.
 
 # Possible errors
 
