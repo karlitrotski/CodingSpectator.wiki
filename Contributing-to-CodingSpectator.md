@@ -88,6 +88,10 @@ Or it is better to set in `Help` / `Preferences` / `Java/Compiler`, property `Co
 
 See [page](http://www.srccodes.com/p/article/34/problem-failed-to-create-task-or-type-eclipse-refreshlocal).
 
+## org.eclipse.swt.SWTException: Invalid thread access while launching eclipse on macosx
+
+You need to have the -XstartOnFirstThread switch when starting the application, see [page](http://stackoverflow.com/questions/7904388/swt-invalid-thread-access-on-mac-osx-eclipse-helios).
+
 ## Unknown resolutions
 
 For now those errors do not affect build process. I can successfully build it, run it, and test it. If anybody know how to solve them, please edit this page and inform us. Usually they disappear after yet another `Clean all`, `Build All` iteration.
