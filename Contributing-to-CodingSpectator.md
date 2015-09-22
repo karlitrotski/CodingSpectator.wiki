@@ -14,6 +14,20 @@ You can follow this [instructions](https://github.com/vazexqi/CodingSpectator/wi
    - in Execution Environments below all environments (except JavaSE-1.7) has a compatible JRE selected
    - in Eclipse Preferences / Java / Compiler, the compiler compliance level is set to 1.6
 
+# Suggestions for the building process
+
+ 1. Disable `Build Automatically` in `Project` menu,
+ 2. clean all the projects from menu `Project`, `Clean...`; set `Clean all projects`, disable `Start a build immediately`, and press `OK`,
+ 3. you can keep `edu.illinois.bundleupdater.*` projects closed, otherwise they will produce an exception at Eclipse startup,
+ 4. build last four projects at the bottom (`org.tmatesoft...`, `org.supercsv`, `org.jcommander`, `org.hsqldb`) by selecting them in the Project Explorer and choosing `Build Project`,
+ 5. build `org.eclipse.*` projects,
+ 6. build `edu.*` projects,
+ 7. once you can execute Eclipse (see next section), you can enable `Build Automatically` in `Project` menu; remember to disable it whenever you have building issues.
+
+# How to run code after successful build
+
+
+
 # Possible errors
 
 [Juraj](https://github.com/JurajKubelka): If I ignore an _API baseline_ error, I have only the expected error about _execution environment_ (see below). And yes, I have about 2000 warnings :-)
